@@ -3,59 +3,109 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Raise Up Entertainment LLC | Original Beats & Music Services</title>
-  <meta name="description" content="Shop original beats and Standard, Exclusive and bundle licenses from Raise Up Entertainment LLC and explore apparel, music production, mixing, mastering, studio sessions, and live event audio.">
+  <title>Beats, Sound Packs &amp; Apparel | Raise Up Entertainment LLC</title>
+  <meta name="description" content="Find your next beat, preview producer sound packs, or shop original Raise Up apparel. Choose your section and explore Raise Up Entertainment LLC.">
+  <link rel="canonical" href="https://raiseupentertainmentllc.com/">
   <link rel="stylesheet" href="styles.css?v=beats-20260724">
+  <link rel="stylesheet" href="home.css?v=20261202">
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#09090f">
   <link rel="apple-touch-icon" href="/icons/icon-192.png">
-<script defer src="scripts/analytics.js?v=20261110-owner"></script></head>
-<body>
-  <nav class="nav">
-    <a class="brand" href="index.html"><span>Raise Up</span> Entertainment</a>
+  <script defer src="scripts/analytics.js?v=20261110-owner"></script>
+  <script defer src="scripts/home.js?v=20261202"></script>
+</head>
+<body class="shop-home">
+  <a class="home-skip" href="#shop">Skip to shopping choices</a>
+  <nav class="nav home-nav" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="Raise Up Entertainment home"><span>Raise Up</span> Entertainment</a>
     <div>
       <a href="beats.html">Beats</a>
-      <a href="apparel.html">Apparel</a>
       <a href="packs.html">Sound Packs</a>
-      <a href="licensing.html">Licensing</a>
-      <a href="mailto:raiseupentllc@gmail.com">Contact</a>
+      <a href="apparel.html">Apparel</a>
     </div>
   </nav>
 
-  <main class="hero">
-    <div class="hero-copy">
-      <p class="eyebrow">Original Music. Real Energy.</p>
-      <h1>Original beats for your next release.</h1>
-      <p>Preview original Raise Up Entertainment production, choose the beat that fits your sound, and purchase your license securely.</p>
-      <div class="hero-actions">
-        <a class="btn primary" href="beats.html">Shop Beats</a>
-        <a class="btn" href="licensing.html">View Licensing</a>
-        <a class="btn" href="apparel.html">Shop Apparel</a>
-      </div>
-    </div>
-    <div class="hero-card beat-launch-card">
-      <p class="eyebrow">Now Available</p>
-      <h3>Swervin · Mafia Drill · Western Drill · Hard Hopes · 16 more original beats</h3>
-      <p>Listen to full-length watermarked previews and choose your next record.</p>
-      <a class="btn primary" href="beats.html">Hear All 20 Beats</a>
-    </div>
+  <main class="shop-portal" id="shop">
+    <header class="portal-intro">
+      <p class="eyebrow">Welcome to Raise Up</p>
+      <h1>Beats. Sound packs. Apparel.</h1>
+      <p>Pick a section below to hear the music, explore the sounds, or shop the clothing.</p>
+    </header>
+
+    <section class="portal-grid" aria-label="Choose what to shop">
+      <article class="portal-card portal-beats" aria-labelledby="homeBeatsHeading">
+        <div class="portal-card-heading">
+          <p class="portal-audience">For artists</p>
+          <h2 id="homeBeatsHeading">Beats</h2>
+          <p>Find an original instrumental for your next song.</p>
+        </div>
+        <a class="portal-action" href="beats.html">Browse Beats <span aria-hidden="true">↗</span></a>
+        <a class="portal-visual beat-visual" href="beats.html" aria-label="Explore the beat catalog">
+          <img class="beat-cover-back" src="assets/img/covers/violin-project.webp" alt="Violin Project beat cover" width="300" height="300" decoding="async">
+          <img class="beat-cover-main" src="assets/img/covers/the-next-hit.webp" alt="The Next Hit beat cover" width="300" height="300" fetchpriority="high" decoding="async">
+        </a>
+        <div class="portal-sample">
+          <p class="preview-label">Try a beat</p>
+          <h3>The Next Hit <span>· Hip-Hop</span></h3>
+          <audio controls preload="none" src="assets/audio/previews/the-next-hit-watermarked-v1.mp3" aria-label="Listen to The Next Hit beat preview"></audio>
+          <p class="portal-detail">Standard licenses from $24.99</p>
+        </div>
+      </article>
+
+      <article class="portal-card portal-packs" aria-labelledby="homePacksHeading">
+        <div class="portal-card-heading">
+          <p class="portal-audience">For producers</p>
+          <h2 id="homePacksHeading">Sound Packs</h2>
+          <p>Build your next track with drums, instruments, and FX.</p>
+        </div>
+        <a class="portal-action" href="packs.html">Explore Sound Packs <span aria-hidden="true">↗</span></a>
+        <div class="portal-visual pack-visual">
+          <div class="pack-preview-top"><span>Growth Essentials</span><strong>60 WAVs</strong></div>
+          <div class="home-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="home-sample-pads" aria-label="Choose a sound to preview" role="group" data-home-samples hidden>
+            <button type="button" aria-pressed="true" data-sample-src="assets/audio/hifi-previews/pack-growth-essentials-60/curated-02.wav" data-sample-title="Guitar · Muted Delay">Guitar <span aria-hidden="true">▶</span></button>
+            <button type="button" aria-pressed="false" data-sample-src="assets/audio/hifi-previews/pack-growth-essentials-60/sample-08.wav" data-sample-title="808 · PGK 808 1 C">808 <span aria-hidden="true">▶</span></button>
+            <button type="button" aria-pressed="false" data-sample-src="assets/audio/hifi-previews/pack-growth-essentials-60/sample-01.wav" data-sample-title="Clap · PGK Clap 1">Clap <span aria-hidden="true">▶</span></button>
+          </div>
+        </div>
+        <div class="portal-sample">
+          <p class="preview-label">Try a sound</p>
+          <h3 id="homeSampleTitle">Guitar <span>· Muted Delay</span></h3>
+          <audio id="homePackPlayer" controls preload="none" src="assets/audio/hifi-previews/pack-growth-essentials-60/curated-02.wav" aria-labelledby="homeSampleTitle"></audio>
+          <p class="portal-detail">Growth Essentials · $6.99</p>
+          <p class="preview-status" id="homePreviewStatus" role="status" hidden></p>
+        </div>
+      </article>
+
+      <article class="portal-card portal-apparel" aria-labelledby="homeApparelHeading">
+        <div class="portal-card-heading">
+          <p class="portal-audience">Wear Raise Up</p>
+          <h2 id="homeApparelHeading">Apparel</h2>
+          <p>Original designs. Bold prints. Find your color and fit.</p>
+        </div>
+        <a class="portal-action" href="apparel.html">Shop Apparel <span aria-hidden="true">↗</span></a>
+        <a class="portal-visual apparel-visual" href="apparel.html" aria-label="Explore Raise Up apparel">
+          <img id="homeApparelPreview" src="https://cdn.printful.me/t/quick-stores/variants/w339/205400666b105c7fbc2fe__825" alt="Gingerbread Hustler Christmas T-shirt with the front design visible" width="825" height="1000" decoding="async">
+          <span class="collection-badge">Christmas Collection</span>
+        </a>
+        <div class="portal-sample apparel-sample">
+          <p class="preview-label">A look at the collection</p>
+          <h3>Holiday style, turned up.</h3>
+          <p class="apparel-price">$19.99 <span>per Christmas tee</span></p>
+          <p class="portal-detail">13 designs · 8 colors · XS–3XL</p>
+        </div>
+      </article>
+    </section>
+
+    <aside class="studio-callout" aria-labelledby="studioHeading">
+      <div><h2 id="studioHeading">Need help with your sound?</h2><p>Mixing, mastering, studio sessions, and live event audio.</p></div>
+      <a class="btn" href="mailto:raiseupentllc@gmail.com">Contact the Studio <span aria-hidden="true">↗</span></a>
+    </aside>
   </main>
 
-  <section class="section">
-    <h2>Build your next release with Raise Up</h2>
-    <div class="service-grid">
-      <div><h3>Beat Licenses</h3><p>Standard licenses from $24.99, three-beat bundles, and Exclusive rights on eligible beats.</p></div>
-      <div><h3>Mixing & Mastering</h3><p>Get your vocals and songs ready for release.</p></div>
-      <div><h3>Studio Sessions</h3><p>Book recording time and collaborate with Raise Up Entertainment.</p></div>
-      <div><h3>Apparel</h3><p>Represent the Raise Up movement with official clothing.</p></div>
-      <div><h3>Sound Packs</h3><p>Explore drums, melodies, and creative tools for producers.</p></div>
-      <div><h3>Live Event Audio</h3><p>Sound, stage, LED wall, and live event support.</p></div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <strong>Raise Up Entertainment LLC</strong>
-    <p><a href="mailto:raiseupentllc@gmail.com">raiseupentllc@gmail.com</a></p>
-  <p class="privacy-links"><a href="privacy.html">Privacy</a> · <button type="button" data-analytics-preferences>Analytics preferences</button></p></footer>
+  <footer class="footer home-footer">
+    <div><strong>Raise Up Entertainment LLC</strong><p>Original music. Original style.</p></div>
+    <div class="home-footer-links"><a href="licensing.html">Beat licensing</a><a href="mailto:raiseupentllc@gmail.com">Contact</a><a href="privacy.html">Privacy</a><button type="button" data-analytics-preferences>Analytics preferences</button></div>
+  </footer>
 </body>
 </html>
