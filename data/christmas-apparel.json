@@ -1,0 +1,759 @@
+{
+  "collection": "Raise Up Christmas Collection",
+  "products": [
+    {
+      "id": "christmas-gingerbread-hustler-get-that-dough",
+      "title": "Gingerbread Hustler - Get That Dough T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/unisex-t-shirt",
+      "description": "Get that holiday dough with our original gingerbread hustler and an oversized front print.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400666b105c7fbc2fe__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400736b105c828269b__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400806b105c8508fa7__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400876b105c875d991__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400946b105c8a362f8__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205401016b105c8c84883__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205401086b105c8f1e740__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205401156b105c9162e5c__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 11.51,
+        "heightInches": 18,
+        "sourceFile": "gingerbread-hustler-get-that-dough-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-frosty-bear-winter-swagger-t-shirt",
+      "title": "Frosty Bear Winter Swagger T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/frosty-bear-winter-swagger-t-shirt",
+      "description": "Frosty Bear brings winter swagger, a Santa hat, and streetwear attitude to your holiday rotation.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516576b105ccb97c59__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516646b105ccf97d10__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516716b105cd2789ce__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516786b105cd52ec89__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516856b105cd81dfd2__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516926b105cdb004f6__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516996b105cde6b642__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205517066b105ce14b34a__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 15,
+        "heightInches": 17.2,
+        "sourceFile": "frosty-bear-winter-swagger-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-higher-for-the-holidays-alien-t-shirt",
+      "title": "Higher for the Holidays Alien T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/higher-for-the-holidays-alien-t-shirt",
+      "description": "Take your holiday style higher with our original festive alien artwork.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518316b105d021cae1__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518386b105d0497961__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518456b105d08392aa__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518526b105d0ad1226__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518596b105d0e37c5d__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518666b105d10d3901__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518736b105d143edce__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518806b105d1717d0f__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 15,
+        "heightInches": 14.76,
+        "sourceFile": "higher-for-the-holidays-alien-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-frosty-bear-christmas-hip-hop-groove-t-shirt",
+      "title": "Frosty Bear Christmas Hip-Hop Groove T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/frosty-bear-christmas-hip-hop-groove-t-shirt",
+      "description": "Frosty Bear brings Christmas energy and hip-hop style to an everyday unisex tee.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521126b105d6961916__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521196b105d6bd7abc__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521266b105d6f4955c__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521336b105d720351f__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521406b105d7582748__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521476b105d7904696__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521546b105d7bbcaeb__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521616b105d7f05ed9__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 15,
+        "heightInches": 16.61,
+        "sourceFile": "frosty-bear-christmas-hip-hop-groove-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-frosty-bear-streetwear-santa-pose-t-shirt",
+      "title": "Frosty Bear Streetwear Santa Pose T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/frosty-bear-streetwear-santa-pose-t-shirt",
+      "description": "Our original Frosty Bear strikes a Santa pose with bold holiday streetwear style.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205522966b105e1c4a894__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523036b105e1ef2a37__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523106b105e221c2da__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523176b105e2507db1__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523246b105e283feef__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523316b105e2b14e91__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523386b105e2e34a07__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523456b105e313401a__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 15,
+        "heightInches": 17.27,
+        "sourceFile": "frosty-bear-streetwear-santa-pose-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-frosty-bear-holiday-streetwear-t-shirt",
+      "title": "Frosty Bear Holiday Streetwear T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/frosty-bear-holiday-streetwear-t-shirt",
+      "description": "Holiday streetwear with our original Frosty Bear artwork, printed big across the front.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525076b105e6036bba__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525146b105e6280a99__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525216b105e65b204e__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525286b105e68267d6__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525356b105e6b4e15a__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525426b105e6e0ad60__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525496b105e712f481__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525566b105e74c9c34__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 14.93,
+        "heightInches": 18,
+        "sourceFile": "frosty-bear-holiday-streetwear-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-festive-alien-santa-ornament-t-shirt",
+      "title": "Festive Alien Santa Ornament T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/festive-alien-santa-ornament-t-shirt",
+      "description": "Alien Santa adds a cannabis ornament and a little extra holiday attitude.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525936b105e9045869__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526006b105e92b4caa__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526076b105e96149ce__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526146b105e9898bd5__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526216b105e9bc0c69__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526286b105e9eade31__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526356b105ea1a3cd0__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526426b105ea4a0a39__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 15,
+        "heightInches": 15,
+        "sourceFile": "festive-alien-santa-with-cannabis-ornament-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-alien-santa-christmas-tree-t-shirt",
+      "title": "Alien Santa Christmas Tree T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/alien-santa-christmas-tree-t-shirt",
+      "description": "An original Alien Santa decorates a cannabis Christmas tree in this festive graphic.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526786b105ec0562a6__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526856b105ec2d707b__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526926b105ec5ddee9__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526996b105ec88f969__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527066b105ecbae9e5__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527136b105ece63b25__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527206b105ed195524__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527276b105ed46454b__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 15,
+        "heightInches": 15.38,
+        "sourceFile": "alien-santa-decorating-a-cannabis-christmas-tree-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-purple-hip-hop-santa-monster-t-shirt",
+      "title": "Purple Hip-Hop Santa Monster T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/purple-hip-hop-santa-monster-t-shirt",
+      "description": "A purple hip-hop Santa monster brings bold color and holiday attitude.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527686b105ee007413__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527756b105ee2edd06__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527826b105ee596b9d__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527896b105ee895451__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527966b105eeb6e912__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528036b105eeea7a65__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528106b105ef13a7d6__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528176b105ef48891c__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 12.12,
+        "heightInches": 18,
+        "sourceFile": "purple-hip-hop-santa-monster-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-gingerbread-get-that-dough-t-shirt",
+      "title": "Gingerbread Get That Dough T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/gingerbread-get-that-dough-t-shirt",
+      "description": "Get that dough this Christmas with our original gingerbread graphic.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528576b105f176df90__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528646b105f1a1d96a__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528716b105f1ce8f24__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528786b105f203a724__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528856b105f23021bd__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528926b105f2628c33__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528996b105f28eb610__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205529066b105f2c29336__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 15,
+        "heightInches": 16.97,
+        "sourceFile": "gingerbread-get-that-dough-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-frosty-bear-urban-santa-style-t-shirt",
+      "title": "Frosty Bear Urban Santa Style T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/frosty-bear-urban-santa-style-t-shirt",
+      "description": "Frosty Bear brings urban Santa style and a bold oversized holiday print.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530476b105f4158fac__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530546b105f43f29ba__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530616b105f46ee921__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530686b105f49c7deb__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530756b105f4c99fbc__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530826b105f4f7cfe2__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530896b105f529461c__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530966b105f55b1106__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 11.96,
+        "heightInches": 18,
+        "sourceFile": "frosty-bear-in-urban-santa-style-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-frosty-bear-holiday-streetwear-sticker-t-shirt",
+      "title": "Frosty Bear Holiday Streetwear Sticker T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/frosty-bear-holiday-streetwear-sticker-t-shirt",
+      "description": "Original Frosty Bear artwork with a sticker-style outline and holiday streetwear energy.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531656b105f849bcdd__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531726b105f871bec1__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531796b105f8a5b7dd__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531866b105f8cd872f__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531936b105f902862a__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532006b105f92bf5a0__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532076b105f960e3a0__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532146b105f98d5af3__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 15,
+        "heightInches": 15.2,
+        "sourceFile": "frosty-bear-holiday-streetwear-sticker-large-print.png"
+      }
+    },
+    {
+      "id": "christmas-festive-teal-hip-hop-monster-t-shirt",
+      "title": "Festive Teal Hip-Hop Monster T-Shirt",
+      "url": "https://raiseupapparel.printful.me/product/festive-teal-hip-hop-monster-t-shirt",
+      "description": "A festive teal monster brings hip-hop style and holiday energy to a bold front print.",
+      "unitAmount": 1999,
+      "currency": "USD",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532776b105fa41894a__825"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532846b105fa685e5a__825"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532916b105fa9d6d9f__825"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532986b105fac5c346__825"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533056b105faf86d9a__825"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533126b105fb239fd6__825"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533196b105fb56ba05__825"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533266b105fb846df2__825"
+        }
+      ],
+      "print": {
+        "placement": "front_large",
+        "widthInches": 11.77,
+        "heightInches": 18,
+        "sourceFile": "festive-teal-hip-hop-monster-large-print.png"
+      }
+    }
+  ]
+}

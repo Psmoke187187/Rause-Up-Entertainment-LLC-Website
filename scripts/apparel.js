@@ -33,7 +33,7 @@
     const body=el('div',undefined,'product-body'),price=el('p',p.price,'tag'),title=el('h3',p.title);
     const printfulSlug = printfulProducts.get(p.id);
     if (printfulSlug) {
-      const link = el('a', 'Buy on Printful', 'btn primary');
+      const link = el('a', 'Buy Now', 'btn primary');
       link.href = 'https://raiseupapparel.printful.me/product/' + printfulSlug;
       const gallery = el('a', 'See more photos', 'btn');
       gallery.href = link.href;
