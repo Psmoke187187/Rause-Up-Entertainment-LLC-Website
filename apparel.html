@@ -18,6 +18,9 @@
     .shirt-swatches button span{width:26px;height:26px;border:1px solid #aaa;border-radius:50%}
     .shirt-photo-controls:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
     .shirt-photo-controls .btn{min-width:44px;min-height:44px;padding:4px 12px;font:inherit;font-size:24px;cursor:pointer}
+    .shirt-views:not([hidden]){display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
+    .shirt-views button{min-height:44px;padding:7px 11px;border:1px solid #ffffff30;border-radius:20px;background:#ffffff08;color:#fff;font:inherit;font-size:14px;cursor:pointer}
+    .shirt-views button[aria-pressed="true"]{border-color:#ffcf71;color:#ffcf71;background:#ffcf7112}
     .collection-intro{max-width:780px;margin:32px 0 24px}
     .shirt-price-guide{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.shirt-price-guide span{padding:10px 14px;border:1px solid #ffffff30;border-radius:10px;background:#ffffff07}.shirt-price-guide strong{color:#ffcf71;margin-right:6px}
     .collection-intro h2{font-size:clamp(28px,4vw,42px);margin:0 0 10px}
@@ -50,7 +53,7 @@
     <div class="page-head">
       <p class="eyebrow">Official Merch Store</p>
       <h1>Raise Up Apparel</h1>
-      <p>Original holiday artwork. Bold prints. Everyday comfort. Swipe through the photos or tap a color to find your favorite, then choose your size when you order.</p>
+      <p>Original holiday artwork. Bold prints. Everyday comfort. Each shirt has its own main photo. Browse different models, lifestyle scenes, and product views. Tap a color or photo style to find your favorite, then choose your size when you order.</p>
     </div>
     <div class="collection-intro">
       <p class="eyebrow">Christmas Collection</p>
@@ -119,6 +122,10 @@
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
           </div>
+          <div class="shirt-views" hidden role="group" aria-label="Gingerbread Hustler - Get That Dough T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Lifestyle flat lay</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Classic male model</button>
+          </div>
         </div>
         <div class="product-body">
           <p class="tag">From $19.99</p>
@@ -185,6 +192,10 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Dark Grey Heather" title="Dark Grey Heather"><span style="background:#3e3c3d"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Frosty Bear Winter Swagger T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Seated lifestyle model</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -253,6 +264,10 @@
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
           </div>
+          <div class="shirt-views" hidden role="group" aria-label="Higher for the Holidays Alien T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Full-body studio model</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Classic male model</button>
+          </div>
         </div>
         <div class="product-body">
           <p class="tag">From $19.99</p>
@@ -269,8 +284,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Frosty Bear Christmas Hip-Hop Groove T-Shirt photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205521126b10b53f37e09__825" alt="Frosty Bear Christmas Hip-Hop Groove T-Shirt in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Flat lay</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205521126b10d7e22ebf4__825" alt="Frosty Bear Christmas Hip-Hop Groove T-Shirt in Black · Male model with plants" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Male model with plants</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205521196b10b540b09ab__825" alt="Frosty Bear Christmas Hip-Hop Groove T-Shirt in Navy · Flat lay" width="825" height="825" loading="lazy" decoding="async">
@@ -301,13 +316,17 @@
               <figcaption>Silver · Flat lay</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205521126b10b53f37e09__825" alt="Frosty Bear Christmas Hip-Hop Groove T-Shirt in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Flat lay</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205521126b105d6961916__825" alt="Frosty Bear Christmas Hip-Hop Groove T-Shirt in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Frosty Bear Christmas Hip-Hop Groove T-Shirt photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Frosty Bear Christmas Hip-Hop Groove T-Shirt photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="Frosty Bear Christmas Hip-Hop Groove T-Shirt color previews" role="group">
@@ -319,6 +338,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Dark Grey Heather" title="Dark Grey Heather"><span style="background:#3e3c3d"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Frosty Bear Christmas Hip-Hop Groove T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Male model with plants</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Lifestyle flat lay</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -336,8 +360,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Frosty Bear Streetwear Santa Pose T-Shirt photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205522966b10b4b45fa8c__825" alt="Frosty Bear Streetwear Santa Pose T-Shirt in Black · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Lifestyle model</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205522966b10d78e0051d__825" alt="Frosty Bear Streetwear Santa Pose T-Shirt in Black · Female model 4" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Female model 4</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205523036b10b4b62156e__825" alt="Frosty Bear Streetwear Santa Pose T-Shirt in Navy · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
@@ -368,13 +392,17 @@
               <figcaption>Silver · Lifestyle model</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205522966b10b4b45fa8c__825" alt="Frosty Bear Streetwear Santa Pose T-Shirt in Black · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Lifestyle model</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205522966b105e1c4a894__825" alt="Frosty Bear Streetwear Santa Pose T-Shirt in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Frosty Bear Streetwear Santa Pose T-Shirt photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Frosty Bear Streetwear Santa Pose T-Shirt photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="Frosty Bear Streetwear Santa Pose T-Shirt color previews" role="group">
@@ -386,6 +414,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Dark Grey Heather" title="Dark Grey Heather"><span style="background:#3e3c3d"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Frosty Bear Streetwear Santa Pose T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Female model 4</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Seated lifestyle model</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -403,8 +436,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Frosty Bear Holiday Streetwear T-Shirt photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205525076b10b3d16ee2c__825" alt="Frosty Bear Holiday Streetwear T-Shirt in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Flat lay</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205525076b10d7244a0b7__825" alt="Frosty Bear Holiday Streetwear T-Shirt in Black · Female studio backdrop" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Female studio backdrop</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205525146b10b3d23345e__825" alt="Frosty Bear Holiday Streetwear T-Shirt in Navy · Flat lay" width="825" height="825" loading="lazy" decoding="async">
@@ -435,13 +468,17 @@
               <figcaption>Silver · Flat lay</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205525076b10b3d16ee2c__825" alt="Frosty Bear Holiday Streetwear T-Shirt in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Flat lay</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205525076b105e6036bba__825" alt="Frosty Bear Holiday Streetwear T-Shirt in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Frosty Bear Holiday Streetwear T-Shirt photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Frosty Bear Holiday Streetwear T-Shirt photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="Frosty Bear Holiday Streetwear T-Shirt color previews" role="group">
@@ -453,6 +490,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Dark Grey Heather" title="Dark Grey Heather"><span style="background:#3e3c3d"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Frosty Bear Holiday Streetwear T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Female studio backdrop</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Lifestyle flat lay</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -470,8 +512,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Festive Alien Santa Ornament T-Shirt photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205525936b10b36e0ce26__825" alt="Festive Alien Santa Ornament T-Shirt in Black · Studio model" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Studio model</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205525936b10d5fbaa8d6__825" alt="Festive Alien Santa Ornament T-Shirt in Black · Gym lifestyle" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Gym lifestyle</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205526006b10b36fc18fd__825" alt="Festive Alien Santa Ornament T-Shirt in Navy · Studio model" width="825" height="825" loading="lazy" decoding="async">
@@ -502,13 +544,17 @@
               <figcaption>Silver · Studio model</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205525936b10b36e0ce26__825" alt="Festive Alien Santa Ornament T-Shirt in Black · Studio model" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Studio model</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205525936b105e9045869__825" alt="Festive Alien Santa Ornament T-Shirt in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Festive Alien Santa Ornament T-Shirt photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Festive Alien Santa Ornament T-Shirt photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="Festive Alien Santa Ornament T-Shirt color previews" role="group">
@@ -520,6 +566,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Dark Grey Heather" title="Dark Grey Heather"><span style="background:#3e3c3d"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Festive Alien Santa Ornament T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Gym lifestyle</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Full-body studio model</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -537,8 +588,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Alien Santa Christmas Tree T-Shirt photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205526786b10b17a6b819__825" alt="Alien Santa Christmas Tree T-Shirt in Black · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Lifestyle model</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205526786b10d579d2135__825" alt="Alien Santa Christmas Tree T-Shirt in Black · Female model with plants" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Female model with plants</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205526856b10b17b9c7a1__825" alt="Alien Santa Christmas Tree T-Shirt in Navy · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
@@ -569,13 +620,17 @@
               <figcaption>Silver · Lifestyle model</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205526786b10b17a6b819__825" alt="Alien Santa Christmas Tree T-Shirt in Black · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Lifestyle model</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205526786b105ec0562a6__825" alt="Alien Santa Christmas Tree T-Shirt in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Alien Santa Christmas Tree T-Shirt photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Alien Santa Christmas Tree T-Shirt photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="Alien Santa Christmas Tree T-Shirt color previews" role="group">
@@ -587,6 +642,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Dark Grey Heather" title="Dark Grey Heather"><span style="background:#3e3c3d"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Alien Santa Christmas Tree T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Female model with plants</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Seated lifestyle model</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -604,8 +664,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Purple Hip-Hop Santa Monster T-Shirt photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205527686b10b11c30a81__825" alt="Purple Hip-Hop Santa Monster T-Shirt in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Flat lay</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205527686b10d44288818__825" alt="Purple Hip-Hop Santa Monster T-Shirt in Black · Classic male model" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Classic male model</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205527756b10b11d6b017__825" alt="Purple Hip-Hop Santa Monster T-Shirt in Navy · Flat lay" width="825" height="825" loading="lazy" decoding="async">
@@ -636,8 +696,8 @@
               <figcaption>Silver · Flat lay</figcaption>
             </figure>
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205527686b105ee007413__825" alt="Purple Hip-Hop Santa Monster T-Shirt in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Alternate model</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205527686b10b11c30a81__825" alt="Purple Hip-Hop Santa Monster T-Shirt in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Flat lay</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
@@ -655,6 +715,10 @@
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
           </div>
+          <div class="shirt-views" hidden role="group" aria-label="Purple Hip-Hop Santa Monster T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Classic male model</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Lifestyle flat lay</button>
+          </div>
         </div>
         <div class="product-body">
           <p class="tag">From $19.99</p>
@@ -671,8 +735,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Gingerbread Get That Dough T-Shirt photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205528576b10b0b460200__825" alt="Gingerbread Get That Dough T-Shirt in Black · Studio model" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Studio model</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205528576b10d37e69430__825" alt="Gingerbread Get That Dough T-Shirt in Black · Female model 2" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Female model 2</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205528646b10b0b59b3f2__825" alt="Gingerbread Get That Dough T-Shirt in Navy · Studio model" width="825" height="825" loading="lazy" decoding="async">
@@ -703,13 +767,17 @@
               <figcaption>Silver · Studio model</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205528576b10b0b460200__825" alt="Gingerbread Get That Dough T-Shirt in Black · Studio model" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Studio model</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205528576b105f176df90__825" alt="Gingerbread Get That Dough T-Shirt in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Gingerbread Get That Dough T-Shirt photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Gingerbread Get That Dough T-Shirt photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="Gingerbread Get That Dough T-Shirt color previews" role="group">
@@ -721,6 +789,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Dark Grey Heather" title="Dark Grey Heather"><span style="background:#3e3c3d"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Gingerbread Get That Dough T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Female model 2</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Full-body studio model</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -738,8 +811,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Frosty Bear Urban Santa Style T-Shirt photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205530476b10b04fb758b__825" alt="Frosty Bear Urban Santa Style T-Shirt in Black · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Lifestyle model</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205530476b10cff7ed3b2__825" alt="Frosty Bear Urban Santa Style T-Shirt in Black · Male studio backdrop" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Male studio backdrop</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205530546b10b050e7854__825" alt="Frosty Bear Urban Santa Style T-Shirt in Navy · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
@@ -770,13 +843,17 @@
               <figcaption>Silver · Lifestyle model</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205530476b10b04fb758b__825" alt="Frosty Bear Urban Santa Style T-Shirt in Black · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Lifestyle model</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205530476b105f4158fac__825" alt="Frosty Bear Urban Santa Style T-Shirt in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Frosty Bear Urban Santa Style T-Shirt photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Frosty Bear Urban Santa Style T-Shirt photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="Frosty Bear Urban Santa Style T-Shirt color previews" role="group">
@@ -788,6 +865,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Dark Grey Heather" title="Dark Grey Heather"><span style="background:#3e3c3d"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Frosty Bear Urban Santa Style T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Male studio backdrop</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Seated lifestyle model</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -805,8 +887,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Frosty Bear Holiday Streetwear Sticker T-Shirt photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205531656b10afe96201c__825" alt="Frosty Bear Holiday Streetwear Sticker T-Shirt in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Flat lay</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205531656b10d0c81eb40__825" alt="Frosty Bear Holiday Streetwear Sticker T-Shirt in Black · Clean product flat lay" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Clean product flat lay</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205531726b10afea3744f__825" alt="Frosty Bear Holiday Streetwear Sticker T-Shirt in Navy · Flat lay" width="825" height="825" loading="lazy" decoding="async">
@@ -837,13 +919,17 @@
               <figcaption>Silver · Flat lay</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205531656b10afe96201c__825" alt="Frosty Bear Holiday Streetwear Sticker T-Shirt in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Flat lay</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205531656b105f849bcdd__825" alt="Frosty Bear Holiday Streetwear Sticker T-Shirt in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Frosty Bear Holiday Streetwear Sticker T-Shirt photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Frosty Bear Holiday Streetwear Sticker T-Shirt photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="Frosty Bear Holiday Streetwear Sticker T-Shirt color previews" role="group">
@@ -855,6 +941,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Dark Grey Heather" title="Dark Grey Heather"><span style="background:#3e3c3d"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Frosty Bear Holiday Streetwear Sticker T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Clean product flat lay</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Lifestyle flat lay</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -872,8 +963,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Festive Teal Hip-Hop Monster T-Shirt photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205532776b10af60d50a5__825" alt="Festive Teal Hip-Hop Monster T-Shirt in Black · Studio model" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Studio model</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205532776b10d23cc5b2c__825" alt="Festive Teal Hip-Hop Monster T-Shirt in Black · Male model 3" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Male model 3</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205532846b10af622b901__825" alt="Festive Teal Hip-Hop Monster T-Shirt in Navy · Studio model" width="825" height="825" loading="lazy" decoding="async">
@@ -904,13 +995,17 @@
               <figcaption>Silver · Studio model</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205532776b10af60d50a5__825" alt="Festive Teal Hip-Hop Monster T-Shirt in Black · Studio model" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Studio model</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/205532776b105fa41894a__825" alt="Festive Teal Hip-Hop Monster T-Shirt in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Festive Teal Hip-Hop Monster T-Shirt photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Festive Teal Hip-Hop Monster T-Shirt photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="Festive Teal Hip-Hop Monster T-Shirt color previews" role="group">
@@ -922,6 +1017,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Dark Grey Heather" title="Dark Grey Heather"><span style="background:#3e3c3d"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Athletic Heather" title="Athletic Heather"><span style="background:#cececc"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Silver" title="Silver"><span style="background:#e3e3dd"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Festive Teal Hip-Hop Monster T-Shirt photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Male model 3</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Full-body studio model</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -942,8 +1042,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="The Flower photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202822886b10aec2529a6__825" alt="The Flower in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Flat lay</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202822886b10d8d8f1902__825" alt="The Flower in Black · Female model 3" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Female model 3</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202822976b10aec367918__825" alt="The Flower in Navy · Flat lay" width="825" height="825" loading="lazy" decoding="async">
@@ -974,13 +1074,17 @@
               <figcaption>Pink · Flat lay</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202822886b10aec2529a6__825" alt="The Flower in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Flat lay</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/202822906b071be7a8612" alt="The Flower in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous The Flower photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next The Flower photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="The Flower color previews" role="group">
@@ -992,6 +1096,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Aqua" title="Aqua"><span style="background:#62b9dc"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Orange" title="Orange"><span style="background:#f18239"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Pink" title="Pink"><span style="background:#eda3bc"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="The Flower photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Female model 3</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Lifestyle flat lay</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -1007,8 +1116,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Scarecrow photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202840006b10ada9266e0__825" alt="Scarecrow in Black · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Lifestyle model</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202840006b10dac048762__825" alt="Scarecrow in Black · Male model 2" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Male model 2</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202840096b10adaaec46e__825" alt="Scarecrow in Navy · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
@@ -1039,13 +1148,17 @@
               <figcaption>Pink · Lifestyle model</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202840006b10ada9266e0__825" alt="Scarecrow in Black · Lifestyle model" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Lifestyle model</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/202840026b07278b5bb9e" alt="Scarecrow in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Scarecrow photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Scarecrow photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="Scarecrow color previews" role="group">
@@ -1057,6 +1170,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Aqua" title="Aqua"><span style="background:#62b9dc"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Orange" title="Orange"><span style="background:#f18239"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Pink" title="Pink"><span style="background:#eda3bc"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Scarecrow photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Male model 2</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Seated lifestyle model</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -1072,8 +1190,8 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Space Man photos">
             <figure>
-              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202840936b10ac277e1b5__825" alt="Space Man in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
-              <figcaption>Black · Flat lay</figcaption>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202840936b10d9743b562__825" alt="Space Man in Black · Hanging shirt" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Hanging shirt</figcaption>
             </figure>
             <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202841026b10ac2919b5e__825" alt="Space Man in Navy · Flat lay" width="825" height="825" loading="lazy" decoding="async">
@@ -1104,13 +1222,17 @@
               <figcaption>Pink · Flat lay</figcaption>
             </figure>
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202840936b10ac277e1b5__825" alt="Space Man in Black · Flat lay" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black · Flat lay</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/202840956b0727c5a169e" alt="Space Man in Black · Alternate model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black · Alternate model</figcaption>
             </figure>
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Space Man photo">‹</button>
-            <span>8 colors · 2 photo styles</span>
+            <span>8 colors · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Space Man photo">›</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="Space Man color previews" role="group">
@@ -1122,6 +1244,11 @@
             <button type="button" data-color-index="5" aria-pressed="false" aria-label="Preview Aqua" title="Aqua"><span style="background:#62b9dc"></span></button>
             <button type="button" data-color-index="6" aria-pressed="false" aria-label="Preview Orange" title="Orange"><span style="background:#f18239"></span></button>
             <button type="button" data-color-index="7" aria-pressed="false" aria-label="Preview Pink" title="Pink"><span style="background:#eda3bc"></span></button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Space Man photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Hanging shirt</button>
+            <button type="button" data-photo-index="8" aria-pressed="false">Lifestyle flat lay</button>
+            <button type="button" data-photo-index="9" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
@@ -1137,6 +1264,10 @@
         <div class="product-art">
           <div class="shirt-photos" tabindex="0" role="region" aria-label="Zombie Lit photos">
             <figure>
+              <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202839916b10daf33d752__825" alt="Zombie Lit in Black Heather · Wrinkled flat lay" width="825" height="825" loading="lazy" decoding="async">
+              <figcaption>Black Heather · Wrinkled flat lay</figcaption>
+            </figure>
+            <figure>
               <img src="https://cdn.printful.me/t/quick-stores/variants/w339/202839916b10adf25e542__825" alt="Zombie Lit in Black Heather · Studio model" width="825" height="825" loading="lazy" decoding="async">
               <figcaption>Black Heather · Studio model</figcaption>
             </figure>
@@ -1147,12 +1278,17 @@
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous Zombie Lit photo">‹</button>
-            <span>Black Heather · 2 model views</span>
+            <span>Black Heather · 3 photo styles</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next Zombie Lit photo">›</button>
+          </div>
+          <div class="shirt-views" hidden role="group" aria-label="Zombie Lit photo styles">
+            <button type="button" data-photo-index="0" aria-pressed="true">Wrinkled flat lay</button>
+            <button type="button" data-photo-index="1" aria-pressed="false">Full-body studio model</button>
+            <button type="button" data-photo-index="2" aria-pressed="false">Classic male model</button>
           </div>
         </div>
         <div class="product-body">
-          <p class="tag">$19.99</p>
+          <p class="tag">From $19.99</p>
           <h3>Zombie Lit</h3>
           <div class="hero-actions">
             <a class="btn" href="https://raiseupapparel.printful.me/product/zombie-lit">See more photos</a>
@@ -1173,6 +1309,16 @@
       const currentIndex = () => Math.round(gallery.scrollLeft / gallery.clientWidth);
       const goTo = index => gallery.scrollTo({ left: index * gallery.clientWidth });
       controls.hidden = false;
+      const photoViews = controls.parentElement.querySelector('.shirt-views');
+      if (photoViews) {
+        photoViews.hidden = false;
+        const viewButtons = [...photoViews.querySelectorAll('button')];
+        viewButtons.forEach(button => button.addEventListener('click', () => goTo(Number(button.dataset.photoIndex))));
+        gallery.addEventListener('scroll', () => {
+          const active = currentIndex();
+          viewButtons.forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.photoIndex) === active)));
+        }, { passive: true });
+      }
       if (swatches?.classList.contains('shirt-swatches')) {
         swatches.hidden = false;
         const buttons = [...swatches.querySelectorAll('button')];

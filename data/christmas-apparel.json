@@ -21,35 +21,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400666b10a77b4b64b__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400666b10a77b4b64b__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400736b10a77c5403e__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400736b10a77c5403e__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400806b10a77d630ed__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400806b10a77d630ed__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400876b10a77e080bb__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400876b10a77e080bb__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400946b10a77ee218e__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400946b10a77ee218e__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205401016b10a77f98450__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205401016b10a77f98450__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205401086b10a78068c04__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205401086b10a78068c04__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205401156b10a78104e55__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205401156b10a78104e55__825",
+          "style": "Lifestyle flat lay"
         }
       ],
       "print": {
@@ -58,12 +66,12 @@
         "heightInches": 18,
         "sourceFile": "gingerbread-hustler-get-that-dough-large-print.png"
       },
-      "mockupStyle": "Flat lifestyle",
+      "mockupStyle": "Lifestyle flat lay",
       "additionalViews": [
         {
           "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205400666b105c7fbc2fe__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -77,7 +85,11 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502196727
+      "printfulProductId": 502196727,
+      "mockupStyles": [
+        "Lifestyle flat lay",
+        "Classic male model"
+      ]
     },
     {
       "id": "christmas-frosty-bear-winter-swagger-t-shirt",
@@ -99,35 +111,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516576b10aacb7e9f7__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516576b10aacb7e9f7__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516646b10aacce4fbd__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516646b10aacce4fbd__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516716b10aace75efe__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516716b10aace75efe__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516786b10aacf3a3d9__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516786b10aacf3a3d9__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516856b10aad03f82a__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516856b10aad03f82a__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516926b10aad116b5c__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516926b10aad116b5c__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516996b10aad1cdb22__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516996b10aad1cdb22__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205517066b10aad28b1f2__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205517066b10aad28b1f2__825",
+          "style": "Seated lifestyle model"
         }
       ],
       "print": {
@@ -136,12 +156,12 @@
         "heightInches": 17.2,
         "sourceFile": "frosty-bear-winter-swagger-large-print.png"
       },
-      "mockupStyle": "Women's Lifestyle 3",
+      "mockupStyle": "Seated lifestyle model",
       "additionalViews": [
         {
           "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205516576b105ccb97c59__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -155,7 +175,11 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502326426
+      "printfulProductId": 502326426,
+      "mockupStyles": [
+        "Seated lifestyle model",
+        "Classic male model"
+      ]
     },
     {
       "id": "christmas-higher-for-the-holidays-alien-t-shirt",
@@ -177,35 +201,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518316b10ab876be52__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518316b10ab876be52__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518386b10ab88be617__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518386b10ab88be617__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518456b10ab89da7fe__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518456b10ab89da7fe__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518526b10ab8af33ac__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518526b10ab8af33ac__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518596b10ab8c46ec9__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518596b10ab8c46ec9__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518666b10ab8d69c50__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518666b10ab8d69c50__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518736b10ab8e6a0b4__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518736b10ab8e6a0b4__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518806b10ab8f82385__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518806b10ab8f82385__825",
+          "style": "Full-body studio model"
         }
       ],
       "print": {
@@ -214,12 +246,12 @@
         "heightInches": 14.76,
         "sourceFile": "higher-for-the-holidays-alien-large-print.png"
       },
-      "mockupStyle": "Men's Lifestyle 5",
+      "mockupStyle": "Full-body studio model",
       "additionalViews": [
         {
           "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205518316b105d021cae1__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -233,7 +265,11 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502327181
+      "printfulProductId": 502327181,
+      "mockupStyles": [
+        "Full-body studio model",
+        "Classic male model"
+      ]
     },
     {
       "id": "christmas-frosty-bear-christmas-hip-hop-groove-t-shirt",
@@ -255,35 +291,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521126b10b53f37e09__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521126b10d7e22ebf4__825",
+          "style": "Male model with plants"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521196b10b540b09ab__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521196b10b540b09ab__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521266b10b542220c3__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521266b10b542220c3__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521336b10b543e793e__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521336b10b543e793e__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521406b10b54625a96__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521406b10b54625a96__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521476b10b54862de5__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521476b10b54862de5__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521546b10b549b2f5b__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521546b10b549b2f5b__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521616b10b54b41a7b__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521616b10b54b41a7b__825",
+          "style": "Lifestyle flat lay"
         }
       ],
       "print": {
@@ -292,12 +336,17 @@
         "heightInches": 16.61,
         "sourceFile": "frosty-bear-christmas-hip-hop-groove-large-print.png"
       },
-      "mockupStyle": "Flat lifestyle",
+      "mockupStyle": "Male model with plants",
       "additionalViews": [
         {
           "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521126b10b53f37e09__825",
+          "style": "Lifestyle flat lay"
+        },
+        {
+          "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205521126b105d6961916__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -311,7 +360,12 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502327866
+      "printfulProductId": 502327866,
+      "mockupStyles": [
+        "Male model with plants",
+        "Lifestyle flat lay",
+        "Classic male model"
+      ]
     },
     {
       "id": "christmas-frosty-bear-streetwear-santa-pose-t-shirt",
@@ -333,35 +387,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205522966b10b4b45fa8c__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205522966b10d78e0051d__825",
+          "style": "Female model 4"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523036b10b4b62156e__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523036b10b4b62156e__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523106b10b4b795965__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523106b10b4b795965__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523176b10b4b914335__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523176b10b4b914335__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523246b10b4bb2965a__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523246b10b4bb2965a__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523316b10b4bcd9728__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523316b10b4bcd9728__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523386b10b4be5c972__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523386b10b4be5c972__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523456b10b4bfefaec__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205523456b10b4bfefaec__825",
+          "style": "Seated lifestyle model"
         }
       ],
       "print": {
@@ -370,12 +432,17 @@
         "heightInches": 17.27,
         "sourceFile": "frosty-bear-streetwear-santa-pose-large-print.png"
       },
-      "mockupStyle": "Women's Lifestyle 3",
+      "mockupStyle": "Female model 4",
       "additionalViews": [
         {
           "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205522966b10b4b45fa8c__825",
+          "style": "Seated lifestyle model"
+        },
+        {
+          "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205522966b105e1c4a894__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -389,7 +456,12 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502328085
+      "printfulProductId": 502328085,
+      "mockupStyles": [
+        "Female model 4",
+        "Seated lifestyle model",
+        "Classic male model"
+      ]
     },
     {
       "id": "christmas-frosty-bear-holiday-streetwear-t-shirt",
@@ -411,35 +483,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525076b10b3d16ee2c__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525076b10d7244a0b7__825",
+          "style": "Female studio backdrop"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525146b10b3d23345e__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525146b10b3d23345e__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525216b10b3d2e6d0e__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525216b10b3d2e6d0e__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525286b10b3d3ba8e0__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525286b10b3d3ba8e0__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525356b10b3d4a72ee__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525356b10b3d4a72ee__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525426b10b3d55b4c0__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525426b10b3d55b4c0__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525496b10b3d6084a9__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525496b10b3d6084a9__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525566b10b3d6e4a9a__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525566b10b3d6e4a9a__825",
+          "style": "Lifestyle flat lay"
         }
       ],
       "print": {
@@ -448,12 +528,17 @@
         "heightInches": 18,
         "sourceFile": "frosty-bear-holiday-streetwear-large-print.png"
       },
-      "mockupStyle": "Flat lifestyle",
+      "mockupStyle": "Female studio backdrop",
       "additionalViews": [
         {
           "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525076b10b3d16ee2c__825",
+          "style": "Lifestyle flat lay"
+        },
+        {
+          "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525076b105e6036bba__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -467,7 +552,12 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502328951
+      "printfulProductId": 502328951,
+      "mockupStyles": [
+        "Female studio backdrop",
+        "Lifestyle flat lay",
+        "Classic male model"
+      ]
     },
     {
       "id": "christmas-festive-alien-santa-ornament-t-shirt",
@@ -489,35 +579,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525936b10b36e0ce26__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525936b10d5fbaa8d6__825",
+          "style": "Gym lifestyle"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526006b10b36fc18fd__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526006b10b36fc18fd__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526076b10b370ae102__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526076b10b370ae102__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526146b10b371dd76f__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526146b10b371dd76f__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526216b10b372e778b__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526216b10b372e778b__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526286b10b37411be7__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526286b10b37411be7__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526356b10b3751fdeb__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526356b10b3751fdeb__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526426b10b376429e5__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526426b10b376429e5__825",
+          "style": "Full-body studio model"
         }
       ],
       "print": {
@@ -526,12 +624,17 @@
         "heightInches": 15,
         "sourceFile": "festive-alien-santa-with-cannabis-ornament-large-print.png"
       },
-      "mockupStyle": "Men's Lifestyle 5",
+      "mockupStyle": "Gym lifestyle",
       "additionalViews": [
         {
           "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525936b10b36e0ce26__825",
+          "style": "Full-body studio model"
+        },
+        {
+          "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205525936b105e9045869__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -545,7 +648,12 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502329067
+      "printfulProductId": 502329067,
+      "mockupStyles": [
+        "Gym lifestyle",
+        "Full-body studio model",
+        "Classic male model"
+      ]
     },
     {
       "id": "christmas-alien-santa-christmas-tree-t-shirt",
@@ -567,35 +675,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526786b10b17a6b819__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526786b10d579d2135__825",
+          "style": "Female model with plants"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526856b10b17b9c7a1__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526856b10b17b9c7a1__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526926b10b17c5e60a__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526926b10b17c5e60a__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526996b10b17d77231__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526996b10b17d77231__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527066b10b17e2c42d__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527066b10b17e2c42d__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527136b10b17f121f9__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527136b10b17f121f9__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527206b10b17feac46__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527206b10b17feac46__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527276b10b180b501a__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527276b10b180b501a__825",
+          "style": "Seated lifestyle model"
         }
       ],
       "print": {
@@ -604,12 +720,17 @@
         "heightInches": 15.38,
         "sourceFile": "alien-santa-decorating-a-cannabis-christmas-tree-large-print.png"
       },
-      "mockupStyle": "Women's Lifestyle 3",
+      "mockupStyle": "Female model with plants",
       "additionalViews": [
         {
           "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526786b10b17a6b819__825",
+          "style": "Seated lifestyle model"
+        },
+        {
+          "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205526786b105ec0562a6__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -623,7 +744,12 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502329264
+      "printfulProductId": 502329264,
+      "mockupStyles": [
+        "Female model with plants",
+        "Seated lifestyle model",
+        "Classic male model"
+      ]
     },
     {
       "id": "christmas-purple-hip-hop-santa-monster-t-shirt",
@@ -645,35 +771,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527686b10b11c30a81__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527686b10d44288818__825",
+          "style": "Classic male model"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527756b10b11d6b017__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527756b10b11d6b017__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527826b10b11ed8dfc__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527826b10b11ed8dfc__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527896b10b120a93c7__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527896b10b120a93c7__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527966b10b122505a1__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527966b10b122505a1__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528036b10b12373c69__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528036b10b12373c69__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528106b10b123f0399__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528106b10b123f0399__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528176b10b124e07b6__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528176b10b124e07b6__825",
+          "style": "Lifestyle flat lay"
         }
       ],
       "print": {
@@ -682,12 +816,12 @@
         "heightInches": 18,
         "sourceFile": "purple-hip-hop-santa-monster-large-print.png"
       },
-      "mockupStyle": "Flat lifestyle",
+      "mockupStyle": "Classic male model",
       "additionalViews": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527686b105ee007413__825",
-          "style": "Alternate model"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205527686b10b11c30a81__825",
+          "style": "Lifestyle flat lay"
         }
       ],
       "maxUnitAmount": 2399,
@@ -701,7 +835,11 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502329408
+      "printfulProductId": 502329408,
+      "mockupStyles": [
+        "Classic male model",
+        "Lifestyle flat lay"
+      ]
     },
     {
       "id": "christmas-gingerbread-get-that-dough-t-shirt",
@@ -723,35 +861,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528576b10b0b460200__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528576b10d37e69430__825",
+          "style": "Female model 2"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528646b10b0b59b3f2__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528646b10b0b59b3f2__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528716b10b0b6b7b1b__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528716b10b0b6b7b1b__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528786b10b0b7e1fea__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528786b10b0b7e1fea__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528856b10b0b8df331__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528856b10b0b8df331__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528926b10b0ba0adb9__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528926b10b0ba0adb9__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528996b10b0bb19b5d__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528996b10b0bb19b5d__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205529066b10b0bbf28c5__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205529066b10b0bbf28c5__825",
+          "style": "Full-body studio model"
         }
       ],
       "print": {
@@ -760,12 +906,17 @@
         "heightInches": 16.97,
         "sourceFile": "gingerbread-get-that-dough-large-print.png"
       },
-      "mockupStyle": "Men's Lifestyle 5",
+      "mockupStyle": "Female model 2",
       "additionalViews": [
         {
           "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528576b10b0b460200__825",
+          "style": "Full-body studio model"
+        },
+        {
+          "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205528576b105f176df90__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -779,7 +930,12 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502329583
+      "printfulProductId": 502329583,
+      "mockupStyles": [
+        "Female model 2",
+        "Full-body studio model",
+        "Classic male model"
+      ]
     },
     {
       "id": "christmas-frosty-bear-urban-santa-style-t-shirt",
@@ -801,35 +957,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530476b10b04fb758b__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530476b10cff7ed3b2__825",
+          "style": "Male studio backdrop"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530546b10b050e7854__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530546b10b050e7854__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530616b10b05238ab3__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530616b10b05238ab3__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530686b10b05303b30__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530686b10b05303b30__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530756b10b053d3e13__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530756b10b053d3e13__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530826b10b054d8c5f__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530826b10b054d8c5f__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530896b10b0558a4d6__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530896b10b0558a4d6__825",
+          "style": "Seated lifestyle model"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530966b10b056527fd__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530966b10b056527fd__825",
+          "style": "Seated lifestyle model"
         }
       ],
       "print": {
@@ -838,12 +1002,17 @@
         "heightInches": 18,
         "sourceFile": "frosty-bear-in-urban-santa-style-large-print.png"
       },
-      "mockupStyle": "Women's Lifestyle 3",
+      "mockupStyle": "Male studio backdrop",
       "additionalViews": [
         {
           "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530476b10b04fb758b__825",
+          "style": "Seated lifestyle model"
+        },
+        {
+          "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205530476b105f4158fac__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -857,7 +1026,12 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502329877
+      "printfulProductId": 502329877,
+      "mockupStyles": [
+        "Male studio backdrop",
+        "Seated lifestyle model",
+        "Classic male model"
+      ]
     },
     {
       "id": "christmas-frosty-bear-holiday-streetwear-sticker-t-shirt",
@@ -879,35 +1053,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531656b10afe96201c__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531656b10d0c81eb40__825",
+          "style": "Clean product flat lay"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531726b10afea3744f__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531726b10afea3744f__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531796b10afeaed3f4__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531796b10afeaed3f4__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531866b10afebaf8c5__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531866b10afebaf8c5__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531936b10afec73c53__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531936b10afec73c53__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532006b10afed17a8b__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532006b10afed17a8b__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532076b10afede5688__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532076b10afede5688__825",
+          "style": "Lifestyle flat lay"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532146b10afeeabb09__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532146b10afeeabb09__825",
+          "style": "Lifestyle flat lay"
         }
       ],
       "print": {
@@ -916,12 +1098,17 @@
         "heightInches": 15.2,
         "sourceFile": "frosty-bear-holiday-streetwear-sticker-large-print.png"
       },
-      "mockupStyle": "Flat lifestyle",
+      "mockupStyle": "Clean product flat lay",
       "additionalViews": [
         {
           "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531656b10afe96201c__825",
+          "style": "Lifestyle flat lay"
+        },
+        {
+          "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205531656b105f849bcdd__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -935,7 +1122,12 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502329978
+      "printfulProductId": 502329978,
+      "mockupStyles": [
+        "Clean product flat lay",
+        "Lifestyle flat lay",
+        "Classic male model"
+      ]
     },
     {
       "id": "christmas-festive-teal-hip-hop-monster-t-shirt",
@@ -957,35 +1149,43 @@
       "images": [
         {
           "color": "Black",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532776b10af60d50a5__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532776b10d23cc5b2c__825",
+          "style": "Male model 3"
         },
         {
           "color": "Navy",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532846b10af622b901__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532846b10af622b901__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Maroon",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532916b10af6327255__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532916b10af6327255__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Red",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532986b10af6438c2d__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532986b10af6438c2d__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Forest",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533056b10af6516892__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533056b10af6516892__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Dark Grey Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533126b10af661f711__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533126b10af661f711__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Athletic Heather",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533196b10af67280cd__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533196b10af67280cd__825",
+          "style": "Full-body studio model"
         },
         {
           "color": "Silver",
-          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533266b10af6822caa__825"
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205533266b10af6822caa__825",
+          "style": "Full-body studio model"
         }
       ],
       "print": {
@@ -994,12 +1194,17 @@
         "heightInches": 18,
         "sourceFile": "festive-teal-hip-hop-monster-large-print.png"
       },
-      "mockupStyle": "Men's Lifestyle 5",
+      "mockupStyle": "Male model 3",
       "additionalViews": [
         {
           "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532776b10af60d50a5__825",
+          "style": "Full-body studio model"
+        },
+        {
+          "color": "Black",
           "url": "https://cdn.printful.me/t/quick-stores/variants/w339/205532776b105fa41894a__825",
-          "style": "Alternate model"
+          "style": "Classic male model"
         }
       ],
       "maxUnitAmount": 2399,
@@ -1013,7 +1218,12 @@
         "3XL": 2399
       },
       "priceLabel": "From $19.99",
-      "printfulProductId": 502330083
+      "printfulProductId": 502330083,
+      "mockupStyles": [
+        "Male model 3",
+        "Full-body studio model",
+        "Classic male model"
+      ]
     }
   ]
 }
