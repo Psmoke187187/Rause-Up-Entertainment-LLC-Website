@@ -136,7 +136,7 @@ ${figures}
           </div>
           <div class="shirt-photo-controls" hidden>
             <button class="btn" type="button" data-photo-step="-1" aria-label="Previous ${title} photo">Previous</button>
-            <span>8 colors · ${styleIndices.size} styles</span>
+            <span>8 colors · ${styleIndices.size} ${styleIndices.size === 1 ? 'style' : 'styles'}</span>
             <button class="btn" type="button" data-photo-step="1" aria-label="Next ${title} photo">Next</button>
           </div>
           <div class="shirt-swatches" hidden aria-label="${title} color previews" role="group">
