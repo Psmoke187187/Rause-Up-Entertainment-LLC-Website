@@ -1,0 +1,223 @@
+{
+  "collection": "Raise Up Originals",
+  "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+  "currency": "USD",
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+  ],
+  "sizePrices": {
+    "XS": 1999,
+    "S": 1999,
+    "M": 1999,
+    "L": 1999,
+    "XL": 1999,
+    "2XL": 2199,
+    "3XL": 2399
+  },
+  "products": [
+    {
+      "designName": "Night Shift Bear",
+      "slug": "night-shift-bear-t-shirt",
+      "title": "Night Shift Bear Unisex T-Shirt",
+      "description": "A bear engineer, headphones, and a mixing desk bring late-night studio energy to a bold front graphic.",
+      "artworkAltText": "A bear wearing headphones and a green jacket operates a mixing desk with amber meter lights.",
+      "colors": [
+        "Black",
+        "Navy",
+        "Dark Grey Heather",
+        "Forest",
+        "Maroon",
+        "Red",
+        "Athletic Heather",
+        "Silver"
+      ],
+      "leadColor": "Black"
+    },
+    {
+      "designName": "Analog Bloom",
+      "slug": "analog-bloom-t-shirt",
+      "title": "Analog Bloom Unisex T-Shirt",
+      "description": "Vinyl, speakers, and reel-to-reel tape grow into a warm retro music-flower graphic.",
+      "artworkAltText": "A vinyl record forms the center of a flower with speaker petals, tape stems, leaves, and reels.",
+      "colors": [
+        "Navy",
+        "Forest",
+        "Black",
+        "Dark Grey Heather",
+        "Maroon",
+        "Red",
+        "Athletic Heather",
+        "Silver"
+      ],
+      "leadColor": "Navy"
+    },
+    {
+      "designName": "Raise the Signal",
+      "slug": "raise-the-signal-t-shirt",
+      "title": "Raise the Signal Unisex T-Shirt",
+      "description": "Bold RAISE UP lettering, rising meters, and a waveform carry the studio energy forward.",
+      "artworkAltText": "Cream RAISE UP lettering with teal shadows, amber audio meters, a waveform, and ENTERTAINMENT LLC below.",
+      "colors": [
+        "Forest",
+        "Black",
+        "Navy",
+        "Maroon",
+        "Dark Grey Heather",
+        "Red",
+        "Silver",
+        "Athletic Heather"
+      ],
+      "leadColor": "Forest"
+    },
+    {
+      "designName": "Moonlit Escape",
+      "slug": "moonlit-escape-t-shirt",
+      "title": "Moonlit Escape Unisex T-Shirt",
+      "description": "A crescent moon lights mountain peaks, evergreens, and a winding river in a quiet nature scene.",
+      "artworkAltText": "A cream crescent moon above layered mountains, evergreen trees, and a river reflecting moonlight.",
+      "colors": [
+        "Navy",
+        "Black",
+        "Dark Grey Heather",
+        "Forest",
+        "Maroon",
+        "Athletic Heather",
+        "Silver",
+        "Red"
+      ],
+      "leadColor": "Navy"
+    },
+    {
+      "designName": "Snack Patrol",
+      "slug": "snack-patrol-raccoon-t-shirt",
+      "title": "Snack Patrol Unisex T-Shirt",
+      "description": "A cheerful raccoon, a bag of fries, and a very important snack mission.",
+      "artworkAltText": "A smiling raccoon sits on a paper bag, eating golden fries from a red carton.",
+      "colors": [
+        "Maroon",
+        "Navy",
+        "Forest",
+        "Black",
+        "Silver",
+        "Athletic Heather",
+        "Dark Grey Heather",
+        "Red"
+      ],
+      "leadColor": "Maroon"
+    },
+    {
+      "designName": "City Ember",
+      "slug": "city-ember-dragon-t-shirt",
+      "title": "City Ember Unisex T-Shirt",
+      "description": "A charcoal and ember-orange dragon coils around a city skyline in a bold fantasy graphic.",
+      "artworkAltText": "A charcoal dragon with orange wings and cream details coils around tall angular city buildings.",
+      "colors": [
+        "Black",
+        "Navy",
+        "Dark Grey Heather",
+        "Silver",
+        "Athletic Heather",
+        "Forest",
+        "Maroon",
+        "Red"
+      ],
+      "leadColor": "Black"
+    },
+    {
+      "designName": "Still Rising",
+      "slug": "still-rising-t-shirt",
+      "title": "Still Rising Unisex T-Shirt",
+      "description": "A rising sun, mountain shapes, and bold STILL RISING lettering keep the message moving forward.",
+      "artworkAltText": "Cream STILL RISING lettering over dark-green mountain shapes beneath an orange sun.",
+      "colors": [
+        "Forest",
+        "Black",
+        "Navy",
+        "Maroon",
+        "Dark Grey Heather",
+        "Silver",
+        "Athletic Heather",
+        "Red"
+      ],
+      "leadColor": "Forest"
+    },
+    {
+      "designName": "Pizza Getaway Fox",
+      "slug": "pizza-getaway-fox-t-shirt",
+      "title": "Pizza Getaway Fox Unisex T-Shirt",
+      "description": "A skateboarding fox makes a cheerful getaway with a pizza box and a cheesy slice.",
+      "artworkAltText": "An orange fox in a teal shirt rides a skateboard while carrying a pizza box and holding a slice.",
+      "colors": [
+        "Black",
+        "Navy",
+        "Forest",
+        "Maroon",
+        "Dark Grey Heather",
+        "Silver",
+        "Athletic Heather",
+        "Red"
+      ],
+      "leadColor": "Black"
+    },
+    {
+      "designName": "Donut Bandit Red Panda",
+      "slug": "donut-bandit-red-panda-t-shirt",
+      "title": "Donut Bandit Red Panda Unisex T-Shirt",
+      "description": "A playful red panda guards a stack of donuts with a bite already underway.",
+      "artworkAltText": "A red panda holds stacked pink, chocolate, and glazed donuts with another small donut in its mouth.",
+      "colors": [
+        "Navy",
+        "Black",
+        "Forest",
+        "Maroon",
+        "Dark Grey Heather",
+        "Silver",
+        "Athletic Heather",
+        "Red"
+      ],
+      "leadColor": "Navy"
+    },
+    {
+      "designName": "Frost Crown Dragon",
+      "slug": "frost-crown-dragon-t-shirt",
+      "title": "Frost Crown Dragon Unisex T-Shirt",
+      "description": "An ice-blue dragon spreads crystal-edged wings around a faceted frozen centerpiece.",
+      "artworkAltText": "A silver-and-blue dragon with crystal-like horns spreads its wings around a large blue ice crystal.",
+      "colors": [
+        "Maroon",
+        "Black",
+        "Navy",
+        "Dark Grey Heather",
+        "Forest",
+        "Red",
+        "Athletic Heather",
+        "Silver"
+      ],
+      "leadColor": "Maroon"
+    },
+    {
+      "designName": "Storm Crown Phoenix",
+      "slug": "storm-crown-phoenix-t-shirt",
+      "title": "Storm Crown Phoenix Unisex T-Shirt",
+      "description": "A violet-and-blue phoenix rises with sweeping wings, gold details, and bright lightning accents.",
+      "artworkAltText": "A violet-and-blue phoenix spreads its wings with cream-and-gold feather tips and cyan lightning.",
+      "colors": [
+        "Black",
+        "Navy",
+        "Dark Grey Heather",
+        "Maroon",
+        "Forest",
+        "Red",
+        "Silver",
+        "Athletic Heather"
+      ],
+      "leadColor": "Black"
+    }
+  ]
+}

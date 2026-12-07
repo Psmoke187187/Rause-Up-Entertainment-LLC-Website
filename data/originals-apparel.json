@@ -1,0 +1,967 @@
+{
+  "collection": "Raise Up Originals",
+  "products": [
+    {
+      "slug": "night-shift-bear-t-shirt",
+      "title": "Night Shift Bear Unisex T-Shirt",
+      "description": "A bear engineer, headphones, and a mixing desk bring late-night studio energy to a bold front graphic.",
+      "artworkAltText": "A bear wearing headphones and a green jacket operates a mixing desk with amber meter lights.",
+      "printfulProductId": 504835144,
+      "url": "https://raiseupapparel.printful.me/product/unisex-t-shirt-6b154ed2ddc26",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "currency": "USD",
+      "unitAmount": 1999,
+      "maxUnitAmount": 2399,
+      "priceLabel": "From $19.99",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "sizePrices": {
+        "XS": 1999,
+        "S": 1999,
+        "M": 1999,
+        "L": 1999,
+        "XL": 1999,
+        "2XL": 2199,
+        "3XL": 2399
+      },
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207141746b154ed42820b__825",
+          "style": "Seated female lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207141816b154ed52d4e0__825",
+          "style": "Seated female lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207142096b154ed9704ff__825",
+          "style": "Seated female lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207142026b154ed892420__825",
+          "style": "Seated female lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207141886b154ed65b784__825",
+          "style": "Seated female lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207141956b154ed790683__825",
+          "style": "Seated female lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207142166b154edab1c55__825",
+          "style": "Seated female lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207142236b154edc0c104__825",
+          "style": "Seated female lifestyle front",
+          "width": 825,
+          "height": 825
+        }
+      ],
+      "additionalViews": [],
+      "mockupStyle": "Seated female lifestyle front",
+      "mockupStyles": [
+        "Seated female lifestyle front"
+      ]
+    },
+    {
+      "slug": "analog-bloom-t-shirt",
+      "title": "Analog Bloom Unisex T-Shirt",
+      "description": "Vinyl, speakers, and reel-to-reel tape grow into a warm retro music-flower graphic.",
+      "artworkAltText": "A vinyl record forms the center of a flower with speaker petals, tape stems, leaves, and reels.",
+      "printfulProductId": 504843283,
+      "url": "https://raiseupapparel.printful.me/product/unisex-t-shirt-6b15541aee63b",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "currency": "USD",
+      "unitAmount": 1999,
+      "maxUnitAmount": 2399,
+      "priceLabel": "From $19.99",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "sizePrices": {
+        "XS": 1999,
+        "S": 1999,
+        "M": 1999,
+        "L": 1999,
+        "XL": 1999,
+        "2XL": 2199,
+        "3XL": 2399
+      },
+      "images": [
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207144836b15541d62476__825",
+          "style": "Flat lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207145046b155420632ec__825",
+          "style": "Flat lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207144766b15541c51218__825",
+          "style": "Flat lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207145116b15542147e4e__825",
+          "style": "Flat lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207144906b15541e7c795__825",
+          "style": "Flat lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207144976b15541f6cf2f__825",
+          "style": "Flat lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207145186b155422301fc__825",
+          "style": "Flat lifestyle front",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207145256b1554235a282__825",
+          "style": "Flat lifestyle front",
+          "width": 825,
+          "height": 825
+        }
+      ],
+      "additionalViews": [],
+      "mockupStyle": "Flat lifestyle front",
+      "mockupStyles": [
+        "Flat lifestyle front"
+      ]
+    },
+    {
+      "slug": "raise-the-signal-t-shirt",
+      "title": "Raise the Signal Unisex T-Shirt",
+      "description": "Bold RAISE UP lettering, rising meters, and a waveform carry the studio energy forward.",
+      "artworkAltText": "Cream RAISE UP lettering with teal shadows, amber audio meters, a waveform, and ENTERTAINMENT LLC below.",
+      "printfulProductId": 505157817,
+      "url": "https://raiseupapparel.printful.me/product/raise-the-signal-unisex-t-shirt",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "currency": "USD",
+      "unitAmount": 1999,
+      "maxUnitAmount": 2399,
+      "priceLabel": "From $19.99",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "sizePrices": {
+        "XS": 1999,
+        "S": 1999,
+        "M": 1999,
+        "L": 1999,
+        "XL": 1999,
+        "2XL": 2199,
+        "3XL": 2399
+      },
+      "images": [
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207395216b16114eb5e36__825",
+          "style": "Male gym lifestyle front"
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207394936b1611474fc00__825",
+          "style": "Male gym lifestyle front"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207395006b16114909adc__825",
+          "style": "Male gym lifestyle front"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207395076b16114abc845__825",
+          "style": "Male gym lifestyle front"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207395286b161150add1a__825",
+          "style": "Male gym lifestyle front"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207395146b16114ca98f6__825",
+          "style": "Male gym lifestyle front"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207395426b161154b14a4__825",
+          "style": "Male gym lifestyle front"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207395356b161152c99f7__825",
+          "style": "Male gym lifestyle front"
+        }
+      ],
+      "additionalViews": [],
+      "mockupStyle": "Male gym lifestyle front",
+      "mockupStyles": [
+        "Male gym lifestyle front"
+      ]
+    },
+    {
+      "slug": "moonlit-escape-t-shirt",
+      "title": "Moonlit Escape Unisex T-Shirt",
+      "description": "A crescent moon lights mountain peaks, evergreens, and a winding river in a quiet nature scene.",
+      "artworkAltText": "A cream crescent moon above layered mountains, evergreen trees, and a river reflecting moonlight.",
+      "printfulProductId": 505159895,
+      "url": "https://raiseupapparel.printful.me/product/moonlit-escape-unisex-t-shirt",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "currency": "USD",
+      "unitAmount": 1999,
+      "maxUnitAmount": 2399,
+      "priceLabel": "From $19.99",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "sizePrices": {
+        "XS": 1999,
+        "S": 1999,
+        "M": 1999,
+        "L": 1999,
+        "XL": 1999,
+        "2XL": 2199,
+        "3XL": 2399
+      },
+      "images": [
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207396466b16124c25cf0__825",
+          "style": "Male studio front"
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207396396b16124807f9b__825",
+          "style": "Male studio front"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207396746b16125b7be0e__825",
+          "style": "Male studio front"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207396676b161257ee1cd__825",
+          "style": "Male studio front"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207396536b16125010b66__825",
+          "style": "Male studio front"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207396816b16125f56e2e__825",
+          "style": "Male studio front"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207396886b161263682e5__825",
+          "style": "Male studio front"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207396606b1612543f381__825",
+          "style": "Male studio front"
+        }
+      ],
+      "additionalViews": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207396336b161244ddfb2__825",
+          "style": "Male studio front pose 2"
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207396336b16124504b72__825",
+          "style": "Male studio front pose 3"
+        }
+      ],
+      "mockupStyle": "Male studio front",
+      "mockupStyles": [
+        "Male studio front",
+        "Male studio front pose 2",
+        "Male studio front pose 3"
+      ]
+    },
+    {
+      "slug": "snack-patrol-raccoon-t-shirt",
+      "title": "Snack Patrol Unisex T-Shirt",
+      "description": "A cheerful raccoon, a bag of fries, and a very important snack mission.",
+      "artworkAltText": "A smiling raccoon sits on a paper bag, eating golden fries from a red carton.",
+      "printfulProductId": 505160508,
+      "url": "https://raiseupapparel.printful.me/product/snack-patrol-unisex-t-shirt",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "currency": "USD",
+      "unitAmount": 1999,
+      "maxUnitAmount": 2399,
+      "priceLabel": "From $19.99",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "sizePrices": {
+        "XS": 1999,
+        "S": 1999,
+        "M": 1999,
+        "L": 1999,
+        "XL": 1999,
+        "2XL": 2199,
+        "3XL": 2399
+      },
+      "images": [
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207397396b1612d8a348e__825",
+          "style": "Female studio front"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207397326b1612d4634e9__825",
+          "style": "Female studio front"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207397536b1612e069491__825",
+          "style": "Female studio front"
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207397256b1612d0857c6__825",
+          "style": "Female studio front"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207397746b1612ec077d1__825",
+          "style": "Female studio front"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207397676b1612e79f49c__825",
+          "style": "Female studio front"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207397606b1612e401833__825",
+          "style": "Female studio front"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207397466b1612dc2dbc6__825",
+          "style": "Female studio front"
+        }
+      ],
+      "additionalViews": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207397196b1612cd9d34f__825",
+          "style": "Female studio front pose 2"
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207397196b1612cdb900d__825",
+          "style": "Female studio front pose 3"
+        }
+      ],
+      "mockupStyle": "Female studio front",
+      "mockupStyles": [
+        "Female studio front",
+        "Female studio front pose 2",
+        "Female studio front pose 3"
+      ]
+    },
+    {
+      "slug": "city-ember-dragon-t-shirt",
+      "title": "City Ember Unisex T-Shirt",
+      "description": "A charcoal and ember-orange dragon coils around a city skyline in a bold fantasy graphic.",
+      "artworkAltText": "A charcoal dragon with orange wings and cream details coils around tall angular city buildings.",
+      "printfulProductId": 505161089,
+      "url": "https://raiseupapparel.printful.me/product/city-ember-unisex-t-shirt",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "currency": "USD",
+      "unitAmount": 1999,
+      "maxUnitAmount": 2399,
+      "priceLabel": "From $19.99",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "sizePrices": {
+        "XS": 1999,
+        "S": 1999,
+        "M": 1999,
+        "L": 1999,
+        "XL": 1999,
+        "2XL": 2199,
+        "3XL": 2399
+      },
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207398486b161365a5135__825",
+          "style": "Male plants lifestyle front"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207398556b1613692c164__825",
+          "style": "Male plants lifestyle front"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207398836b161379687ba__825",
+          "style": "Male plants lifestyle front"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207398976b161380de783__825",
+          "style": "Male plants lifestyle front"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207398906b16137d04421__825",
+          "style": "Male plants lifestyle front"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207398766b161374e8b88__825",
+          "style": "Male plants lifestyle front"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207398626b16136d43e2d__825",
+          "style": "Male plants lifestyle front"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207398696b16137135b13__825",
+          "style": "Male plants lifestyle front"
+        }
+      ],
+      "additionalViews": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207398426b161362ebcb0__825",
+          "style": "Male plants lifestyle front pose 2"
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207398426b16136312052__825",
+          "style": "Male plants lifestyle front pose 3"
+        }
+      ],
+      "mockupStyle": "Male plants lifestyle front",
+      "mockupStyles": [
+        "Male plants lifestyle front",
+        "Male plants lifestyle front pose 2",
+        "Male plants lifestyle front pose 3"
+      ]
+    },
+    {
+      "slug": "still-rising-t-shirt",
+      "title": "Still Rising Unisex T-Shirt",
+      "description": "A rising sun, mountain shapes, and bold STILL RISING lettering keep the message moving forward.",
+      "artworkAltText": "Cream STILL RISING lettering over dark-green mountain shapes beneath an orange sun.",
+      "printfulProductId": 505161727,
+      "url": "https://raiseupapparel.printful.me/product/still-rising-unisex-t-shirt",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "currency": "USD",
+      "unitAmount": 1999,
+      "maxUnitAmount": 2399,
+      "priceLabel": "From $19.99",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "sizePrices": {
+        "XS": 1999,
+        "S": 1999,
+        "M": 1999,
+        "L": 1999,
+        "XL": 1999,
+        "2XL": 2199,
+        "3XL": 2399
+      },
+      "images": [
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207400326b16144b1fcb9__825",
+          "style": "Female plants lifestyle front"
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207400046b1614398b9db__825",
+          "style": "Female plants lifestyle front"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207400116b16143df0fb9__825",
+          "style": "Female plants lifestyle front"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207400186b1614435d487__825",
+          "style": "Female plants lifestyle front"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207400396b16144ef1e64__825",
+          "style": "Female plants lifestyle front"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207400536b16145772367__825",
+          "style": "Female plants lifestyle front"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207400466b16145300005__825",
+          "style": "Female plants lifestyle front"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207400256b1614475d6c6__825",
+          "style": "Female plants lifestyle front"
+        }
+      ],
+      "additionalViews": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207399986b1614363aa56__825",
+          "style": "Female plants lifestyle front pose 2"
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207399986b16143687768__825",
+          "style": "Female plants lifestyle front pose 3"
+        }
+      ],
+      "mockupStyle": "Female plants lifestyle front",
+      "mockupStyles": [
+        "Female plants lifestyle front",
+        "Female plants lifestyle front pose 2",
+        "Female plants lifestyle front pose 3"
+      ]
+    },
+    {
+      "slug": "pizza-getaway-fox-t-shirt",
+      "title": "Pizza Getaway Fox Unisex T-Shirt",
+      "description": "A skateboarding fox makes a cheerful getaway with a pizza box and a cheesy slice.",
+      "artworkAltText": "An orange fox in a teal shirt rides a skateboard while carrying a pizza box and holding a slice.",
+      "printfulProductId": 505162064,
+      "url": "https://raiseupapparel.printful.me/product/pizza-getaway-fox-unisex-t-shirt",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "currency": "USD",
+      "unitAmount": 1999,
+      "maxUnitAmount": 2399,
+      "priceLabel": "From $19.99",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "sizePrices": {
+        "XS": 1999,
+        "S": 1999,
+        "M": 1999,
+        "L": 1999,
+        "XL": 1999,
+        "2XL": 2199,
+        "3XL": 2399
+      },
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401146b1614b141281__825",
+          "style": "Male model two front"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401216b1614b548aa5__825",
+          "style": "Male model two front"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401426b1614c25135b__825",
+          "style": "Male model two front"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401286b1614b977af5__825",
+          "style": "Male model two front"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401496b1614c6abd62__825",
+          "style": "Male model two front"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401636b1614cfa34ba__825",
+          "style": "Male model two front"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401566b1614cb3f6ce__825",
+          "style": "Male model two front"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401356b1614bdcfd6b__825",
+          "style": "Male model two front"
+        }
+      ],
+      "additionalViews": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401086b1614ad502c2__825",
+          "style": "Male model two front pose 2"
+        }
+      ],
+      "mockupStyle": "Male model two front",
+      "mockupStyles": [
+        "Male model two front",
+        "Male model two front pose 2"
+      ]
+    },
+    {
+      "slug": "donut-bandit-red-panda-t-shirt",
+      "title": "Donut Bandit Red Panda Unisex T-Shirt",
+      "description": "A playful red panda guards a stack of donuts with a bite already underway.",
+      "artworkAltText": "A red panda holds stacked pink, chocolate, and glazed donuts with another small donut in its mouth.",
+      "printfulProductId": 505162368,
+      "url": "https://raiseupapparel.printful.me/product/donut-bandit-red-panda-unisex-t-shirt",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "currency": "USD",
+      "unitAmount": 1999,
+      "maxUnitAmount": 2399,
+      "priceLabel": "From $19.99",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "sizePrices": {
+        "XS": 1999,
+        "S": 1999,
+        "M": 1999,
+        "L": 1999,
+        "XL": 1999,
+        "2XL": 2199,
+        "3XL": 2399
+      },
+      "images": [
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401786b161518c3fce__825",
+          "style": "Female model three front"
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401716b161514438bc__825",
+          "style": "Female model three front"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401996b16152622f2c__825",
+          "style": "Female model three front"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401856b16151d04888__825",
+          "style": "Female model three front"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207402066b16152ad3543__825",
+          "style": "Female model three front"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207402206b161534b9f4f__825",
+          "style": "Female model three front"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207402136b161530201fe__825",
+          "style": "Female model three front"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401926b1615218aebb__825",
+          "style": "Female model three front"
+        }
+      ],
+      "additionalViews": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401656b16150fea34c__825",
+          "style": "Female model three front pose 2"
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207401656b16151015895__825",
+          "style": "Female model three front pose 3"
+        }
+      ],
+      "mockupStyle": "Female model three front",
+      "mockupStyles": [
+        "Female model three front",
+        "Female model three front pose 2",
+        "Female model three front pose 3"
+      ]
+    },
+    {
+      "slug": "frost-crown-dragon-t-shirt",
+      "title": "Frost Crown Dragon Unisex T-Shirt",
+      "description": "An ice-blue dragon spreads crystal-edged wings around a faceted frozen centerpiece.",
+      "artworkAltText": "A silver-and-blue dragon with crystal-like horns spreads its wings around a large blue ice crystal.",
+      "printfulProductId": 505162638,
+      "url": "https://raiseupapparel.printful.me/product/frost-crown-dragon-unisex-t-shirt",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "currency": "USD",
+      "unitAmount": 1999,
+      "maxUnitAmount": 2399,
+      "priceLabel": "From $19.99",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "sizePrices": {
+        "XS": 1999,
+        "S": 1999,
+        "M": 1999,
+        "L": 1999,
+        "XL": 1999,
+        "2XL": 2199,
+        "3XL": 2399
+      },
+      "images": [
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207402976b16157905dd4__825",
+          "style": "Hanger front"
+        },
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207402836b161575c95bd__825",
+          "style": "Hanger front"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207402906b161577663dc__825",
+          "style": "Hanger front"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207403186b16157e3383e__825",
+          "style": "Hanger front"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207403116b16157c83c1d__825",
+          "style": "Hanger front"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207403046b16157ac332c__825",
+          "style": "Hanger front"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207403256b16157fe37fb__825",
+          "style": "Hanger front"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207403326b16158171d27__825",
+          "style": "Hanger front"
+        }
+      ],
+      "additionalViews": [],
+      "mockupStyle": "Hanger front",
+      "mockupStyles": [
+        "Hanger front"
+      ]
+    },
+    {
+      "slug": "storm-crown-phoenix-t-shirt",
+      "title": "Storm Crown Phoenix Unisex T-Shirt",
+      "description": "A violet-and-blue phoenix rises with sweeping wings, gold details, and bright lightning accents.",
+      "artworkAltText": "A violet-and-blue phoenix spreads its wings with cream-and-gold feather tips and cyan lightning.",
+      "printfulProductId": 505163026,
+      "url": "https://raiseupapparel.printful.me/product/storm-crown-phoenix-unisex-t-shirt",
+      "product": "Bella + Canvas 3001 Unisex Staple T-Shirt",
+      "currency": "USD",
+      "unitAmount": 1999,
+      "maxUnitAmount": 2399,
+      "priceLabel": "From $19.99",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "sizePrices": {
+        "XS": 1999,
+        "S": 1999,
+        "M": 1999,
+        "L": 1999,
+        "XL": 1999,
+        "2XL": 2199,
+        "3XL": 2399
+      },
+      "images": [
+        {
+          "color": "Black",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207404416b1615e12ed32__825",
+          "style": "Flat large print front"
+        },
+        {
+          "color": "Navy",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207404486b1615e2cca21__825",
+          "style": "Flat large print front"
+        },
+        {
+          "color": "Dark Grey Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207404766b1615e9e609c__825",
+          "style": "Flat large print front"
+        },
+        {
+          "color": "Maroon",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207404556b1615e48c962__825",
+          "style": "Flat large print front"
+        },
+        {
+          "color": "Forest",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207404696b1615e8296c2__825",
+          "style": "Flat large print front"
+        },
+        {
+          "color": "Red",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207404626b1615e675f28__825",
+          "style": "Flat large print front"
+        },
+        {
+          "color": "Silver",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207404906b1615ed5e5ac__825",
+          "style": "Flat large print front"
+        },
+        {
+          "color": "Athletic Heather",
+          "url": "https://cdn.printful.me/t/quick-stores/variants/w339/207404836b1615ebae7fc__825",
+          "style": "Flat large print front"
+        }
+      ],
+      "additionalViews": [],
+      "mockupStyle": "Flat large print front",
+      "mockupStyles": [
+        "Flat large print front"
+      ]
+    }
+  ]
+}
