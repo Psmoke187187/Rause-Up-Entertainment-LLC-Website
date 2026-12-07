@@ -2,7 +2,7 @@
 (function () {
   const EMAIL = 'raiseupentllc@gmail.com';
   const SOURCE = 'https://raiseupentertainmentllc.com/contact.html';
-  const ENDPOINT = 'https://formsubmit.co/ajax/' + EMAIL;
+  const ENDPOINT = 'https://api.web3forms.com/submit';
   const REASONS = {
     exclusive: 'Exclusive beat license',
     beats: 'Beat or sound pack question',
@@ -22,6 +22,8 @@
     return { reason, beat: beat ? beat.title : requested };
   }
   function makePayload(values) {
+    const accessKey = oneLine(values.access_key, 100);
+    if (!accessKey) throw new Error('Contact email setup is not complete.');
     const name = oneLine(values.name, 100);
     const email = oneLine(values.email, 254);
     const reason = Object.values(REASONS).includes(values.reason) ? values.reason : '';
@@ -30,11 +32,11 @@
     if (!name || !email || !reason || !message) throw new Error('Please complete your name, email, reason, and message.');
     if (reason === REASONS.exclusive && !beat) throw new Error('Please include the beat name for your exclusive inquiry.');
     return {
-      name, email, reason, ...(beat ? { beat } : {}), message,
-      _replyto: email,
-      _subject: oneLine('Raise Up inquiry | ' + reason + (beat ? ' | ' + beat : ''), 220),
-      _template: 'table', _url: SOURCE,
-      _honey: String(values._honey || '')
+      access_key: accessKey, name, email, reason, ...(beat ? { beat } : {}), message,
+      replyto: email, from_name: 'Raise Up website',
+      subject: oneLine('Raise Up inquiry | ' + reason + (beat ? ' | ' + beat : ''), 220),
+      form_page: SOURCE,
+      ...(values.botcheck ? { botcheck: values.botcheck } : {})
     };
   }
   async function deliver(values, fetcher, signal) {
@@ -95,6 +97,12 @@
     form.reset(); fields.hidden = false; feedback.hidden = true; another.hidden = true;
     applyPrefill(); name.focus();
   });
+  if (!form.elements.namedItem('access_key').value.trim()) {
+    submit.disabled = true;
+    feedback.hidden = false;
+    status.textContent = 'Our contact form is being connected. Please email ' + EMAIL + ' for now.';
+    return;
+  }
   if (typeof window.fetch !== 'function' || typeof AbortController !== 'function') return;
   form.addEventListener('submit', async event => {
     event.preventDefault();
@@ -104,7 +112,7 @@
     }
     if (!form.reportValidity()) return;
     const values = Object.fromEntries(new FormData(form));
-    if (values._honey) return;
+    if (values.botcheck) return;
     sending = true;
     fields.disabled = true;
     submit.textContent = 'Sending…';

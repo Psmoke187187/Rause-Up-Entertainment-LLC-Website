@@ -5,13 +5,13 @@
 ## Email delivery
 
 - Recipient: `raiseupentllc@gmail.com`.
-- Provider: FormSubmit, through its documented HTTPS AJAX endpoint. Native form POST remains available when JavaScript is disabled or Fetch is unavailable.
-- The sender's email is supplied in `email` and `_replyto`, so the owner can use Reply to respond to the customer.
+- Provider: Web3Forms, through its documented HTTPS JSON endpoint. The free plan allows 250 submissions per month. Native form POST remains available when JavaScript is disabled or Fetch is unavailable.
+- The sender's email is supplied in `email` and `replyto`, so the owner can use Reply to respond to the customer.
 - The form does not subscribe visitors to marketing, reserve beat rights, accept payment, or send an automatic response to a customer.
-- No email credentials or API keys are included in the public site. Customer data is sent by POST and is not stored in browser storage or analytics.
-- A hidden honeypot supplements the provider's spam filtering. The native submission path retains the provider's default verification.
+- No mailbox credentials or private API keys are included in the public site. The provider’s public form access key is an email destination alias, intended for client-side forms. Customer data is sent by POST and is not stored in browser storage or analytics.
+- A hidden honeypot supplements the provider's spam filtering. The provider also applies its spam filtering.
 
-The recipient must complete FormSubmit's email verification for this form. Keep the existing public contact links unchanged until activation and a real submission have been verified in the business inbox. Never put an activation URL in this repository.
+Pending setup: create or sign in to a free Web3Forms account using `raiseupentllc@gmail.com`, create the website contact form, and insert its public form access key in `contact.html`. The first provider’s test failed with a network error and has been replaced in this draft. Do not publish the new navigation links until the replacement service accepts a live submission and the corresponding message arrives in the business inbox. Never put a login or email verification URL in this repository.
 
 ## Verification
 
