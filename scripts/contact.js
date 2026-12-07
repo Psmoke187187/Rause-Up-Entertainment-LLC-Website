@@ -44,7 +44,10 @@
       body: JSON.stringify(makePayload(values)), signal
     });
     const result = await response.json();
-    if (!response.ok || !(result?.success === true || result?.success === 'true')) throw new Error('Delivery was not confirmed.');
+    if (!response.ok || !(result?.success === true || result?.success === 'true')) {
+      const detail = typeof result?.message === 'string' ? oneLine(result.message, 500) : 'HTTP ' + response.status;
+      throw new Error('Delivery was not confirmed. ' + detail);
+    }
     return result;
   }
   if (typeof module !== 'undefined' && module.exports) module.exports = { REASONS, prefill, makePayload, deliver };
@@ -118,6 +121,7 @@
       another.hidden = false;
       window.RUEAnalytics?.track('contact', { detail: 'form-sent' });
     } catch (error) {
+      console.warn('Contact delivery failed:', error.name, error.message);
       feedback.dataset.state = 'error';
       status.textContent = 'We couldn’t confirm that your message was sent. Your details are still here. Please try again, or email ' + EMAIL + '.';
     } finally {

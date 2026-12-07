@@ -1,3 +1,4 @@
+#contactFields[hidden],#contactAnother[hidden]{display:none!important}
 .contact-skip{position:absolute;left:16px;top:-90px;z-index:20;padding:12px 18px;background:#f5bd49;color:#09090f;border-radius:10px;font-weight:800}
 .contact-skip:focus{top:12px}
 .contact-page{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:start;gap:clamp(28px,6vw,86px);max-width:1320px;margin:auto;padding-top:64px;padding-bottom:80px}
