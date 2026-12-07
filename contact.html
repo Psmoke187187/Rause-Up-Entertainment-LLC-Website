@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Raise Up Entertainment LLC</title>
+  <meta name="description" content="Contact Raise Up Entertainment LLC about exclusive beats, music production, studio sessions, event audio, or an order.">
+  <link rel="canonical" href="https://raiseupentertainmentllc.com/contact.html">
+  <link rel="stylesheet" href="styles.css?v=beats-20261110">
+  <link rel="stylesheet" href="contact.css?v=20261207-1">
+  <script defer src="scripts/catalog.js?v=beat-licenses-2"></script>
+  <script defer src="scripts/contact.js?v=20261207-1"></script>
+  <script defer src="scripts/analytics.js?v=20261110-owner"></script>
+</head>
+<body>
+  <a class="contact-skip" href="#contactForm">Skip to contact form</a>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="index.html"><span>Raise Up</span> Entertainment</a>
+    <div><a href="beats.html">Beats</a><a href="apparel.html">Apparel</a><a href="packs.html">Sound Packs</a><a href="licensing.html">Licensing</a><a href="contact.html" aria-current="page">Contact</a></div>
+  </nav>
+  <main class="page contact-page">
+    <header class="contact-intro">
+      <p class="eyebrow">Let's connect</p>
+      <h1>Contact<br>Raise Up.</h1>
+      <p>Ask about a beat, plan a session, or get help with an order. Tell us what you need, and we'll reply by email.</p>
+      <div class="contact-note">
+        <h2>Interested in an exclusive beat?</h2>
+        <p>Choose <strong>Exclusive beat license</strong> and include the beat name. Tell us about your project so we can check availability and discuss the details with you.</p>
+        <a href="beats.html">Browse the beats</a>
+      </div>
+    </header>
+    <section class="contact-panel" aria-labelledby="contactHeading">
+      <h2 id="contactHeading">Send us a message</h2>
+      <p class="contact-required">All fields are required unless marked optional.</p>
+      <form id="contactForm" action="https://formsubmit.co/raiseupentllc@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Raise Up website inquiry">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_url" value="https://raiseupentertainmentllc.com/contact.html">
+        <input type="hidden" name="_next" value="https://raiseupentertainmentllc.com/contact-thanks.html">
+        <div class="contact-honey" aria-hidden="true"><label for="contactWebsite">Leave this field empty</label><input id="contactWebsite" name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
+        <fieldset id="contactFields">
+          <legend class="contact-sr-only">Your contact details and message</legend>
+          <div class="contact-row">
+            <div class="contact-field"><label for="contactName">Name</label><input id="contactName" name="name" type="text" autocomplete="name" maxlength="100" required></div>
+            <div class="contact-field"><label for="contactEmail">Email</label><input id="contactEmail" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required><span class="contact-help">We'll reply to this address.</span></div>
+          </div>
+          <div class="contact-field">
+            <label for="contactReason">Reason for contacting us</label>
+            <select id="contactReason" name="reason" required>
+              <option value="">Choose a reason</option>
+              <option>Exclusive beat license</option>
+              <option>Beat or sound pack question</option>
+              <option>Mixing or mastering</option>
+              <option>Studio session</option>
+              <option>Live event audio</option>
+              <option>Apparel or order support</option>
+              <option>Business or collaboration</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="contact-field" id="contactBeatField">
+            <label for="contactBeat"><span id="contactBeatLabel">Beat or sound pack name</span><span id="contactBeatOptional"> (optional)</span></label>
+            <input id="contactBeat" name="beat" type="text" list="contactBeatOptions" maxlength="120" autocomplete="off" aria-describedby="contactBeatHelp">
+            <datalist id="contactBeatOptions"></datalist>
+            <span class="contact-help" id="contactBeatHelp">Choose a beat from the suggestions or type the name.</span>
+          </div>
+          <div class="contact-field"><label for="contactMessage">Message</label><textarea id="contactMessage" name="message" rows="6" maxlength="5000" placeholder="Tell us what you have in mind. For order help, include the order number if you have it." required></textarea></div>
+          <p class="contact-privacy">We use your details to respond to your message. <a href="privacy.html#contact-inquiries">Privacy details</a>.</p>
+          <button class="btn primary contact-send" id="contactSend" type="submit">Send message</button>
+        </fieldset>
+      </form>
+      <div class="contact-feedback" id="contactFeedback" hidden>
+        <p id="contactStatus" role="status" aria-live="polite" tabindex="-1"></p>
+        <button class="btn" id="contactAnother" type="button" hidden>Send another message</button>
+      </div>
+      <p class="contact-email">Prefer email? <a href="mailto:raiseupentllc@gmail.com">raiseupentllc@gmail.com</a></p>
+      <noscript><p class="contact-help">For exclusive inquiries, include the beat name. After you press Send message, follow the form's verification step to complete your message.</p></noscript>
+    </section>
+  </main>
+  <footer class="footer"><strong>Raise Up Entertainment LLC</strong><p>Beats · Sound packs · Apparel · Mixing · Mastering · Event audio</p><p class="privacy-links"><a href="privacy.html">Privacy</a> · <button type="button" data-analytics-preferences>Analytics preferences</button></p></footer>
+</body>
+</html>
