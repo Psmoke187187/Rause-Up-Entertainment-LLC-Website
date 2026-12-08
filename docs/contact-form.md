@@ -11,7 +11,7 @@
 - No mailbox credentials or private API keys are included in the public site. The provider’s public form access key is an email destination alias, intended for client-side forms. Customer data is sent by POST and is not stored in browser storage or analytics.
 - A hidden honeypot supplements the provider's spam filtering. The provider also applies its spam filtering.
 
-Pending setup: create or sign in to a free Web3Forms account using `raiseupentllc@gmail.com`, create the website contact form, and insert its public form access key in `contact.html`. The first provider’s test failed with a network error and has been replaced in this draft. Do not publish the new navigation links until the replacement service accepts a live submission and the corresponding message arrives in the business inbox. Never put a login or email verification URL in this repository.
+The owner created the Web3Forms form and supplied its public access key on December 8, 2026. Live sending is paused until the provider's recipient is corrected and delivery to `raiseupentllc@gmail.com` is verified. The fields, exclusive-beat selection, and Reply-To header passed two real submission tests. The destination still requires correction in the owner's Web3Forms account. The first provider’s test failed with a network error and has been replaced in this draft. Do not publish the new navigation links until the replacement service accepts a live submission and the corresponding message arrives in the business inbox. Never put a login or email verification URL in this repository.
 
 ## Verification
 
