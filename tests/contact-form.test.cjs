@@ -8,7 +8,7 @@ const { REASONS, prefill, makePayload, deliver } = require('../scripts/contact.j
 const scope = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../scripts/catalog.js'), 'utf8'), scope);
 const catalog = scope.window.RAISEUP_BEATS;
-const inquiry = { name: 'Website Test', email: 'raiseupentllc@gmail.com', reason: REASONS.exclusive, beat: 'The Next Hit', message: 'This is a form-delivery setup test, not a customer order.' };
+const inquiry = { access_key: '00000000-0000-4000-8000-000000000000', name: 'Website Test', email: 'raiseupentllc@gmail.com', reason: REASONS.exclusive, beat: 'The Next Hit', message: 'This is a form-delivery setup test, not a customer order.' };
 
 test('every catalog beat can prefill an exclusive inquiry, with no customer data in the link', () => {
   assert.ok(catalog.length >= 20);
@@ -25,12 +25,12 @@ test('exclusive requests need a beat and the owner can reply directly to the sub
   assert.throws(() => makePayload({ ...inquiry, beat: ' ' }), /beat name/);
   const payload = makePayload({ ...inquiry, name: ' Customer Name ', email: 'customer@example.com', beat: 'The Next Hit\r\nAnother header' });
   assert.equal(payload.name, 'Customer Name');
-  assert.equal(payload._replyto, 'customer@example.com');
+  assert.equal(payload.replyto, 'customer@example.com');
   assert.equal(payload.email, 'customer@example.com');
-  assert.equal(/[\r\n]/.test(payload._subject), false);
-  assert.equal(payload._url, 'https://raiseupentertainmentllc.com/contact.html');
-  assert.equal(payload._cc, undefined);
-  assert.equal(payload._autoresponse, undefined);
+  assert.equal(/[\r\n]/.test(payload.subject), false);
+  assert.equal(payload.form_page, 'https://raiseupentertainmentllc.com/contact.html');
+  assert.equal(payload.ccemail, undefined);
+  assert.equal(payload.autoresponse, undefined);
   assert.equal(makePayload({ ...inquiry, reason: REASONS.apparel }).beat, undefined);
 });
 
@@ -40,13 +40,13 @@ test('delivery uses the business inbox through POST and never includes message d
     request = { url, options };
     return { ok: true, json: async () => ({ success: 'true' }) };
   });
-  assert.equal(request.url, 'https://formsubmit.co/ajax/raiseupentllc@gmail.com');
+  assert.equal(request.url, 'https://api.web3forms.com/submit');
   assert.equal(request.options.method, 'POST');
   assert.equal(request.options.credentials, 'omit');
   const body = JSON.parse(request.options.body);
   assert.equal(body.message, inquiry.message);
   assert.equal(body.beat, inquiry.beat);
-  assert.equal(body._replyto, inquiry.email);
+  assert.equal(body.replyto, inquiry.email);
 });
 
 test('provider rejection, HTTP errors, and lost responses never count as confirmed delivery', async () => {
@@ -62,11 +62,11 @@ test('provider rejection, HTTP errors, and lost responses never count as confirm
 
 test('the form has native validation, a no-JavaScript POST path, and required privacy and spam controls', () => {
   const html = fs.readFileSync(path.join(__dirname, '../contact.html'), 'utf8');
-  assert.match(html, /action="https:\/\/formsubmit.co\/raiseupentllc@gmail.com" method="POST"/);
+  assert.match(html, /action="https:\/\/api.web3forms.com\/submit" method="POST"/);
   for (const id of ['contactName', 'contactEmail', 'contactReason', 'contactMessage']) {
     assert.match(html, new RegExp('<(?:input|select|textarea)[^>]*id="' + id + '"[^>]*required'));
   }
-  assert.match(html, /name="_honey"/);
+  assert.match(html, /name="botcheck"/);
   assert.match(html, /privacy.html#contact-inquiries/);
   assert.doesNotMatch(html, /name="_captcha" value="false"/);
 });
