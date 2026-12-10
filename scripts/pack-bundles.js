@@ -24,7 +24,7 @@
     list.innerHTML = choices.map(p => {
       const checked = selected.has(p.id);
       const disabled = !checked && selected.size >= need;
-      return '<label class="bundle-choice'+(checked?' is-selected':'')+'"><input type="checkbox" data-bundle-id="'+esc(p.id)+'" '+(checked?'checked ':'')+(disabled?'disabled ':'')+'/><span class="bundle-choice-title">'+esc(p.title)+'</span><small>'+inventory[p.id].sourceAudioCount+' audio files found in Drive</small></label>';
+      return '<label class="bundle-choice'+(checked?' is-selected':'')+'"><input type="checkbox" data-bundle-id="'+esc(p.id)+'" '+(checked?'checked ':'')+(disabled?'disabled ':'')+'/><span class="bundle-choice-title">'+esc(p.title)+'</span><small>'+inventory[p.id].sourceAudioCount+' audio files in the full pack</small></label>';
     }).join('');
     const missing = need - selected.size;
     summary.textContent = selected.size+' of '+need+' selected · Proposed bundle price '+cost+(missing ? ' · Select '+missing+' more' : ' · Ready to request review');

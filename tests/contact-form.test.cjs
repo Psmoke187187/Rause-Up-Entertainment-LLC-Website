@@ -34,7 +34,7 @@ test('exclusive requests need a beat and the owner can reply directly to the sub
   assert.equal(makePayload({ ...inquiry, reason: REASONS.apparel }).beat, undefined);
 });
 
-test('delivery uses the business inbox through POST and never includes message data in the URL', async () => {
+test('the submission uses POST, keeps message data out of the URL, and sets the customer reply address', async () => {
   let request;
   await deliver(inquiry, async (url, options) => {
     request = { url, options };

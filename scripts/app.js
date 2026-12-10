@@ -10,7 +10,8 @@ function updatePlayer() {
   if (playerBtn) { playerBtn.textContent = playing ? '❚❚' : '▶'; playerBtn.setAttribute('aria-label', playing ? 'Pause preview' : 'Play preview'); }
   grid?.querySelectorAll('[data-preview-id]').forEach(button => { const active = current?.id === button.dataset.previewId && playing; button.textContent = active ? '❚❚ Pause Preview' : '▶ Play Preview'; button.setAttribute('aria-pressed', String(active)); });
 }
-function sendListening() { if (current && pending > 0) { track('beat_listen', {beat: current.id, seconds: Math.min(20,pending), percent: Math.min(100, Math.round(listened / 30 * 100))}); pending = 0; } }
+function listeningPercent() { const duration = audio?.duration; return Number.isFinite(duration) && duration > 0 ? Math.min(100, Math.round(listened / duration * 100)) : 0; }
+function sendListening() { if (current && pending > 0) { track('beat_listen', {beat: current.id, seconds: Math.min(20,pending), percent: listeningPercent()}); pending = 0; } }
 function resetMetrics() { metrics = window.createPreviewMetrics(); listened = 0; pending = 0; }
 function playBeat(beat) {
   if (!audio || !beat) return;
@@ -21,10 +22,10 @@ function playBeat(beat) {
 }
 playerBtn?.addEventListener('click', () => { if (current) playBeat(current); });
 audio?.addEventListener('playing', () => { metrics.reset(); track(started ? 'beat_resume' : 'beat_start', {beat: current.id}); started = true; updatePlayer(); });
-audio?.addEventListener('pause', () => { sendListening(); metrics.reset(); if (current && !audio.ended) track('beat_pause', {beat:current.id,percent:Math.round(listened/30*100)}); updatePlayer(); });
+audio?.addEventListener('pause', () => { sendListening(); metrics.reset(); if (current && !audio.ended) track('beat_pause', {beat:current.id,percent:listeningPercent()}); updatePlayer(); });
 audio?.addEventListener('seeking', () => metrics.reset());
 audio?.addEventListener('timeupdate', () => { const result = metrics.sample(audio.currentTime, performance.now()/1000, !audio.paused, audio.seeking); listened=result.total; pending+=result.delta; if(pending>=5)sendListening(); });
-audio?.addEventListener('ended', () => { sendListening(); track('beat_complete', {beat:current.id,percent:Math.min(100,Math.round(listened/30*100))}); updatePlayer(); });
+audio?.addEventListener('ended', () => { sendListening(); track('beat_complete', {beat:current.id,percent:listeningPercent()}); updatePlayer(); });
 audio?.addEventListener('error', () => { if (!current) return; track('beat_error', {beat:current.id,detail:String(audio.error?.code||0)}); playerTitle.textContent=current.title+' — preview unavailable; please retry'; updatePlayer(); });
 window.addEventListener('rue:analytics-enabled', () => {resetMetrics(); if(current&&!audio.paused)track('beat_start',{beat:current.id}); observeCards();});
 window.addEventListener('rue:page-exit', sendListening);
@@ -135,7 +136,7 @@ if (bundleForm) {
     window.location.assign(checkout.href);
   });
 }
-function card(b) { return `<article class="beat-card" data-beat-id="${esc(b.id)}"><img src="${esc(b.cover)}" alt="${esc(b.title)} beat cover" loading="lazy" width="768" height="768"><div class="beat-body"><div class="beat-heading"><p class="tag">${esc(b.genre)}</p><p class="beat-price">$24.99</p></div><h2>${esc(b.title)}</h2><p>${esc(b.mood)}</p><p class="meta">Full-length watermarked preview · ${esc(standardCheckouts[b.id].format)} master</p><button class="preview" data-preview-id="${esc(b.id)}" aria-label="Preview ${esc(b.title)}" aria-pressed="false">▶ Play Preview</button><div class="buy-row"><a href="${esc(standardCheckouts[b.id].url)}">Buy Standard · $24.99</a> <a href="${esc(exclusiveRequest(b))}">Ask about Exclusive</a></div></div></article>`; }
+function card(b) { return `<article class="beat-card" data-beat-id="${esc(b.id)}"><img src="${esc(b.cover)}" alt="${esc(b.title)} beat cover" loading="lazy" width="768" height="768"><div class="beat-body"><div class="beat-heading"><p class="tag">${esc(b.genre)}</p><p class="beat-price">$24.99</p></div><h2>${esc(b.title)}</h2><p>${esc(b.mood)}</p><p class="meta">Full-length watermarked preview · ${esc(standardCheckouts[b.id].format)} master</p><button class="preview" data-preview-id="${esc(b.id)}" aria-label="Preview ${esc(b.title)}" aria-pressed="false">▶ Play Preview</button><div class="buy-row"><a href="${esc(standardCheckouts[b.id].url)}" data-beat-id="${esc(b.id)}">Buy Standard · $24.99</a> <a href="${esc(exclusiveRequest(b))}">Ask about Exclusive</a></div></div></article>`; }
 function render(){if(!grid)return 0;const term=(search?.value||'').toLowerCase().trim(),style=genre?.value||'';const list=beats.filter(b=>(!style||b.genre===style)&&`${b.title} ${b.genre} ${b.mood}`.toLowerCase().includes(term));grid.innerHTML=list.length?list.map(card).join(''):'<div class="empty-state"><h3>No beats found</h3><p>Try another search or style.</p></div>';grid.querySelectorAll('[data-preview-id]').forEach(button=>button.addEventListener('click',()=>playBeat(beats.find(b=>b.id===button.dataset.previewId))));updatePlayer();observeCards();return list.length;}
 if(genre){[...new Set(beats.map(b=>b.genre))].sort().forEach(name=>{const option=document.createElement('option');option.value=name;option.textContent=name;genre.appendChild(option)});genre.addEventListener('change',()=>{const count=render();track('genre_filter',{detail:genre.value||'All styles',percent:count});});}
 let searchTimer;search?.addEventListener('input',()=>{const count=render();clearTimeout(searchTimer);searchTimer=setTimeout(()=>track('search',{detail:'results-'+count}),700);});

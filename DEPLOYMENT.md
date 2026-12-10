@@ -2,35 +2,42 @@
 
 Production: https://raiseupentertainmentllc.com
 
-The root of this repository is deployed by `.github/workflows/static.yml` to GitHub Pages on each push to `main`.
+The repository root is published through GitHub Pages. The custom `.github/workflows/static.yml` workflow runs `node --test tests/*.test.cjs` before deployment. Inspect the workflow result and the live files after each change; a completed build or an HTTP 200 response does not prove a completed customer purchase.
 
 ## Catalog and previews
 
-`scripts/catalog.js` lists the 20 beats and their preview files. Standard and Exclusive ordering starts on `beats.html`. The published audio paths contain 30 decoded seconds taken from the midpoint of each private master. `docs/preview-manifest.json` records the source duration and excerpt boundaries, without publishing masters or private file links. Rebuild using:
+`scripts/catalog.js` lists 20 beats and their full-length watermarked previews. Standard licenses and Pick Any 3 bundles use the Payment Links in `scripts/app.js`. Exclusive licenses are inquiries and require availability review and a signed agreement before payment.
 
-```sh
-python scripts/build_previews.py /absolute/path/to/private-masters
-```
+The public previews are not the private purchased masters. The `build_previews.py` script and `docs/preview-manifest.json` document an older 30-second excerpt workflow; do not use them to overwrite the current full-length previews. Keep private masters outside this public repository. Update the relevant script or asset cache version when publishing replacements.
 
-The private master folder must remain outside this repository. Cache versions in `beats.html` and the preview URLs must be updated after replacing assets.
+`scripts/packs-catalog.js`, `pack-previews.js`, and `pack-inventory.js` define sound-pack prices, preview paths, and dated source counts. A source-folder count is not a tested customer download or proof of redistribution permission. Match every active price and product to the delivery whitelist. The custom pack builder requests review by email; the fixed pack offers use their own checkout links.
+
+## Customer payment and delivery paths
+
+- Beats and sound packs: Stripe-hosted Payment Links, followed by the separate hourly Beat and Sound Pack Delivery task. That task verifies paid status and exact product/price/link mappings before using the business mailbox. Its enabled flag does not establish a successful run. Read the latest result and reconcile paid orders with delivered email, license, and files.
+- Apparel: Buy Now links on `apparel.html` lead to `raiseupapparel.printful.me`. Printful Quick Stores handles customer checkout, production, and shipping. Quick Store payouts require the owner's Printful tax/legal and Stripe onboarding. A working legacy API-store connection does not verify Quick Store payouts or fulfillment.
+- Contact: `contact.html` contains the inquiry form and exclusive-beat prefill. The form is paused while its recipient routing is unresolved. Do not enable it or replace the working email navigation until an actual submission reaches `raiseupentllc@gmail.com` with the correct customer Reply-To and fields. Unit tests validate payloads, not the provider's recipient configuration.
+
+The public `api/stripe-webhook.example.js` file is an example, not evidence that a production fulfillment webhook is deployed. Payment redirects and client references are never payment authorization.
+
+Quick Store references:
+- https://help.printful.com/hc/en-us/articles/50265789222801-How-is-Quick-Stores-billing-different-from-usual-Printful-billing-e-g-Shopify-billing
+- https://help.printful.com/hc/en-us/articles/50265737106193-How-does-shipping-for-Quick-Stores-work
+- https://help.printful.com/hc/en-us/articles/50265765622417-How-do-I-get-paid-with-Quick-Stores
 
 ## Analytics and owner dashboard
 
 Owner dashboard: https://raise-up-owner-insights.gsantiago0829.chatgpt.site
 
-The dashboard is hosted separately with owner-only ChatGPT sign-in. It is not linked from public navigation. Its page and API routes reject unauthenticated requests. Sites access controls restrict access to the owner; there is no public client password or API secret.
+Dashboard project: `appgprj_6af3cf561a5c81918405f3ac1cc95704`
+Event service project: `appgprj_6af3cf8e9b0881918e5fac1ba60dfbf3`
 
-`scripts/analytics.js` sends consented activity to the event service. The event service exposes a write-only public activity endpoint with origin validation, bounded payloads, deduplication, rate limits, bot filtering, and validated event types. Report/control endpoints require a server secret shared only with the private dashboard. Neither a source URL nor knowledge of the dashboard URL grants report access.
+These are separate Sites projects with their own source, access controls, deployment history, and runtime secrets. Do not add secrets to this public repository. Verify owner-only dashboard access and signed payment-event handling against the current production service before relying on its sales totals.
 
-The dashboard measures visitor/browser estimates, 30-minute visits, page views, active visible time, sections, individual beat listening, product order requests, clicks, sources, and anonymous journeys. It includes charts, date ranges, CSV export, a collection pause switch, and a verification-traffic filter. The data starts at installation; historical visits cannot be reconstructed.
+`scripts/analytics.js` sends optional, consented browsing activity. Full-length beat percentages use the loaded audio duration; listening time excludes seeks and pauses. Checkout clicks and success-page views are not completed sales.
 
-Staff: opening `?analytics_exclude=1` on the public website excludes that browser. Restore it at `privacy.html`. Verification uses `?analytics_test=1`; those events are excluded from ordinary reports. Optional analytics remains off until consent and respects browser privacy signals.
+Staff can open `?analytics_exclude=1` to exclude their browser and restore the choice at `privacy.html`. Verification traffic uses `?analytics_test=1`. Optional analytics stays off until consent and respects browser privacy signals.
 
-Stripe sales are counted only from signed server payment notifications. Client clicks and visiting success.html cannot create sales. Apparel currently uses email order requests; sound packs remain coming soon. Those sections have interest tracking, not completed online-sale reporting.
+## Validation before promotion
 
-## Private service source
-
-Dashboard project: appgprj_6af3cf561a5c81918405f3ac1cc95704
-Event service project: appgprj_6af3cf8e9b0881918e5fac1ba60dfbf3
-
-Their separate Sites repositories contain source and deployment history. Runtime secrets remain in the hosting secret store. Do not add secrets to this public repository.
+Run `node --test tests/*.test.cjs` and inspect the production deployment. Confirm the actual contact recipient, the Stripe account that owns the current links, successful paid-order checks, delivery content and download access, and the current Quick Store's payout/order settings. Preserve the paid-only gates and duplicate prevention. Use owner-approved no-charge tests; do not place paid test orders or mark test transactions as sales.
