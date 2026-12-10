@@ -1,20 +1,29 @@
-# Website contact form
+# Company contact and exclusive inquiries
 
-`contact.html` accepts a name, email address, reason, message, and a beat or sound pack name when relevant. An exclusive inquiry requires a beat name. Catalog links can prefill the form with `contact.html?reason=exclusive&beat=<catalog-id>`.
+The contact page uses FormSubmit to forward inquiries to raiseupentllc@gmail.com. The recipient was activated through a verification email in that business mailbox. Owner setup checks confirmed receipt of an exclusive inquiry with a beat and a studio inquiry without one, including name, customer email, reason, message, and the customer Reply-To.
 
-## Email delivery
+## Customer flow
 
-- Recipient: `raiseupentllc@gmail.com`.
-- Provider: Web3Forms, through its documented HTTPS JSON endpoint. The free plan allows 250 submissions per month. Native form POST remains available when JavaScript is disabled or Fetch is unavailable.
-- The sender's email is supplied in `email` and `replyto`, so the owner can use Reply to respond to the customer.
-- The form does not subscribe visitors to marketing, reserve beat rights, accept payment, or send an automatic response to a customer.
-- No mailbox credentials or private API keys are included in the public site. The provider’s public form access key is an email destination alias, intended for client-side forms. Customer data is sent by POST and is not stored in browser storage or analytics.
-- A hidden honeypot supplements the provider's spam filtering. The provider also applies its spam filtering.
+Primary Contact links open contact.html. Each Ask about Exclusive link passes only the public beat ID and reason; the form resolves the title from the catalog and requires it for exclusive inquiries. Custom sound-pack bundle requests pass only known public pack IDs and prefill the inquiry from the catalog. No private customer message, email, or name is placed in the URL.
 
-The owner created the Web3Forms form and supplied its public access key on December 8, 2026. Live sending is paused until the provider's recipient is corrected and delivery to `raiseupentllc@gmail.com` is verified. The fields, exclusive-beat selection, and Reply-To header passed two real submission tests. The destination still requires correction in the owner's Web3Forms account. The first provider’s test failed with a network error and has been replaced in this draft. Do not publish the new navigation links until the replacement service accepts a live submission and the corresponding message arrives in the business inbox. Never put a login or email verification URL in this repository.
+The browser validates the fields, submits JSON over HTTPS, and shows success only after a successful provider response. It retains the entered details on failure, prevents duplicate sends while pending, and offers the business email as a fallback. The native POST path remains available when enhanced submission is unavailable and may show the provider's spam verification.
 
-## Verification
+Submissions do not subscribe people to marketing, reserve exclusive rights, or constitute orders. Exclusive availability and the agreement are reviewed before collecting payment.
 
-Run `node --test tests/contact-form.test.cjs`. Confirm the live form's required fields, selected-beat prefilling, sending feedback, received email, and Reply-To address before replacing the existing contact links.
+## Delivery and spam controls
 
-The local sparse checkout omits sound-preview files; the full GitHub Actions suite checks those assets in its complete checkout. Do not remove or weaken preview checks for a contact-form change.
+- Native form: https://formsubmit.co/raiseupentllc@gmail.com
+- Enhanced submission: https://formsubmit.co/ajax/raiseupentllc@gmail.com
+- Customer reply address: _replyto, taken only from the submitted customer email
+- Honeypot: _honey; no _cc, _autoresponse, or captcha-disabling field is configured
+- Success page: https://raiseupentertainmentllc.com/contact-thanks.html
+
+Review the actual business inbox and spam folder when diagnosing delivery. A green unit test or HTTP response alone does not establish inbox receipt. Keep the form's provider privacy disclosure current.
+
+Provider references:
+https://formsubmit.co/documentation
+https://formsubmit.co/ajax-documentation
+https://formsubmit.co/help
+https://formsubmit.co/privacy.pdf
+
+Validation: node --test tests/*.test.cjs

@@ -7,9 +7,10 @@
   <meta name="description" content="Contact Raise Up Entertainment LLC about exclusive beats, music production, studio sessions, event audio, or an order.">
   <link rel="canonical" href="https://raiseupentertainmentllc.com/contact.html">
   <link rel="stylesheet" href="styles.css?v=beats-20261110">
-  <link rel="stylesheet" href="contact.css?v=20261208-3">
+  <link rel="stylesheet" href="contact.css?v=20261209">
   <script defer src="scripts/catalog.js?v=beat-licenses-2"></script>
-  <script defer src="scripts/contact.js?v=20261208-3"></script>
+  <script defer src="scripts/packs-catalog.js?v=20261209"></script>
+  <script defer src="scripts/contact.js?v=business-inbox-20261209"></script>
   <script defer src="scripts/analytics.js?v=20261110-owner"></script>
 </head>
 <body>
@@ -32,13 +33,12 @@
     <section class="contact-panel" aria-labelledby="contactHeading">
       <h2 id="contactHeading">Send us a message</h2>
       <p class="contact-required">All fields are required unless marked optional.</p>
-      <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="">
-        <input type="hidden" name="subject" value="Raise Up website inquiry">
-        <input type="hidden" name="from_name" value="Raise Up website">
-        <input type="hidden" name="form_page" value="https://raiseupentertainmentllc.com/contact.html">
-        <input type="hidden" name="redirect" value="https://raiseupentertainmentllc.com/contact-thanks.html">
-        <div class="contact-honey" aria-hidden="true"><label for="contactWebsite">Leave this field empty</label><input id="contactWebsite" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off"></div>
+      <form id="contactForm" action="https://formsubmit.co/raiseupentllc@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Raise Up website inquiry">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_url" value="https://raiseupentertainmentllc.com/contact.html">
+        <input type="hidden" name="_next" value="https://raiseupentertainmentllc.com/contact-thanks.html">
+        <div class="contact-honey" aria-hidden="true"><label for="contactWebsite">Leave this field empty</label><input id="contactWebsite" name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
         <fieldset id="contactFields">
           <legend class="contact-sr-only">Your contact details and message</legend>
           <div class="contact-row">
@@ -67,7 +67,7 @@
           </div>
           <div class="contact-field"><label for="contactMessage">Message</label><textarea id="contactMessage" name="message" rows="6" maxlength="5000" placeholder="Tell us what you have in mind. For order help, include the order number if you have it." required></textarea></div>
           <p class="contact-privacy">We use your details to respond to your message. <a href="privacy.html#contact-inquiries">Privacy details</a>.</p>
-          <button class="btn primary contact-send" id="contactSend" type="submit" disabled>Send message</button>
+          <button class="btn primary contact-send" id="contactSend" type="submit">Send message</button>
         </fieldset>
       </form>
       <div class="contact-feedback" id="contactFeedback" hidden>
@@ -75,7 +75,7 @@
         <button class="btn" id="contactAnother" type="button" hidden>Send another message</button>
       </div>
       <p class="contact-email">Prefer email? <a href="mailto:raiseupentllc@gmail.com">raiseupentllc@gmail.com</a></p>
-      <noscript><p class="contact-help">The form is currently unavailable. Email raiseupentllc@gmail.com and include the beat name for exclusive inquiries.</p></noscript>
+      <noscript><p class="contact-help">For exclusive inquiries, include the beat name. Press Send message to continue; spam verification may appear before the form is sent.</p></noscript>
     </section>
   </main>
   <footer class="footer"><strong>Raise Up Entertainment LLC</strong><p>Beats · Sound packs · Apparel · Mixing · Mastering · Event audio</p><p class="privacy-links"><a href="privacy.html">Privacy</a> · <button type="button" data-analytics-preferences>Analytics preferences</button></p></footer>

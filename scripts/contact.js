@@ -2,7 +2,7 @@
 (function () {
   const EMAIL = 'raiseupentllc@gmail.com';
   const SOURCE = 'https://raiseupentertainmentllc.com/contact.html';
-  const ENDPOINT = 'https://api.web3forms.com/submit';
+  const ENDPOINT = 'https://formsubmit.co/ajax/' + EMAIL;
   const REASONS = {
     exclusive: 'Exclusive beat license',
     beats: 'Beat or sound pack question',
@@ -14,16 +14,20 @@
     general: 'Something else'
   };
   const oneLine = (value, limit) => String(value || '').replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, limit);
-  function prefill(search, catalog) {
+  function prefill(search, catalog, packs = []) {
     const query = new URLSearchParams(search);
     const requested = oneLine(query.get('beat'), 120);
     const beat = (catalog || []).find(item => item.id === requested);
     const reason = REASONS[query.get('reason')] || (!query.has('reason') && requested ? REASONS.exclusive : '');
+    const ids = (query.get('bundle') || '').split(',').filter(Boolean);
+    const bundle = ids.map(id => packs.find(pack => pack.id === id));
+    if (reason === REASONS.beats && [3, 5].includes(ids.length) && new Set(ids).size === ids.length && bundle.every(Boolean)) {
+      const cost = ids.length === 5 ? '$27.99' : '$17.99';
+      return { reason, beat: ids.length + '-pack bundle', message: 'Hello Raise Up Entertainment,\n\nI am interested in the proposed ' + ids.length + '-pack bundle for ' + cost + '.\n\n' + bundle.map(pack => '- ' + pack.title).join('\n') + '\n\nPlease confirm the final contents, availability, and checkout link before payment.' };
+    }
     return { reason, beat: beat ? beat.title : requested };
   }
   function makePayload(values) {
-    const accessKey = oneLine(values.access_key, 100);
-    if (!accessKey) throw new Error('Contact email setup is not complete.');
     const name = oneLine(values.name, 100);
     const email = oneLine(values.email, 254);
     const reason = Object.values(REASONS).includes(values.reason) ? values.reason : '';
@@ -32,11 +36,10 @@
     if (!name || !email || !reason || !message) throw new Error('Please complete your name, email, reason, and message.');
     if (reason === REASONS.exclusive && !beat) throw new Error('Please include the beat name for your exclusive inquiry.');
     return {
-      access_key: accessKey, name, email, reason, ...(beat ? { beat } : {}), message,
-      replyto: email, from_name: 'Raise Up website',
-      subject: oneLine('Raise Up inquiry | ' + reason + (beat ? ' | ' + beat : ''), 220),
-      form_page: SOURCE,
-      ...(values.botcheck ? { botcheck: values.botcheck } : {})
+      name, email, reason, ...(beat ? { beat } : {}), message,
+      _replyto: email,
+      _subject: oneLine('Raise Up inquiry | ' + reason + (beat ? ' | ' + beat : ''), 220),
+      _url: SOURCE, _template: 'table', _honey: oneLine(values._honey, 1000)
     };
   }
   async function deliver(values, fetcher, signal) {
@@ -85,9 +88,10 @@
     document.getElementById('contactBeatOptional').textContent = exclusive ? ' (required)' : ' (optional)';
   }
   function applyPrefill() {
-    const initial = prefill(window.location.search, catalog);
+    const initial = prefill(window.location.search, catalog, window.RAISEUP_PACKS || []);
     if (initial.reason) reason.value = initial.reason;
     if (initial.beat) beat.value = initial.beat;
+    if (initial.message) message.value = initial.message;
     updateReason();
   }
   applyPrefill();
@@ -97,12 +101,6 @@
     form.reset(); fields.hidden = false; feedback.hidden = true; another.hidden = true;
     applyPrefill(); name.focus();
   });
-  if (!form.elements.namedItem('access_key').value.trim()) {
-    submit.disabled = true;
-    feedback.hidden = false;
-    status.textContent = 'Our contact form is being connected. Please email ' + EMAIL + ' for now.';
-    return;
-  }
   if (typeof window.fetch !== 'function' || typeof AbortController !== 'function') return;
   form.addEventListener('submit', async event => {
     event.preventDefault();
@@ -112,7 +110,7 @@
     }
     if (!form.reportValidity()) return;
     const values = Object.fromEntries(new FormData(form));
-    if (values.botcheck) return;
+    if (values._honey) return;
     sending = true;
     fields.disabled = true;
     submit.textContent = 'Sending…';

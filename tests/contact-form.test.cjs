@@ -8,12 +8,18 @@ const { REASONS, prefill, makePayload, deliver } = require('../scripts/contact.j
 const scope = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../scripts/catalog.js'), 'utf8'), scope);
 const catalog = scope.window.RAISEUP_BEATS;
-const inquiry = { access_key: '00000000-0000-4000-8000-000000000000', name: 'Website Test', email: 'raiseupentllc@gmail.com', reason: REASONS.exclusive, beat: 'The Next Hit', message: 'This is a form-delivery setup test, not a customer order.' };
+const inquiry = { name: 'Website Test', email: 'raiseupentllc@gmail.com', reason: REASONS.exclusive, beat: 'The Next Hit', message: 'This is a form-delivery setup test, not a customer order.' };
 
 test('every catalog beat can prefill an exclusive inquiry, with no customer data in the link', () => {
   assert.ok(catalog.length >= 20);
   for (const beat of catalog) {
-    const query = new URLSearchParams({ reason: 'exclusive', beat: beat.id });
+    const app = fs.readFileSync(path.join(__dirname, '../scripts/app.js'), 'utf8');
+    const definition = app.match(/^const exclusiveRequest = .*;$/m)?.[0];
+    assert.ok(definition);
+    const exclusiveRequest = vm.runInNewContext(definition + '\nexclusiveRequest;', { URLSearchParams });
+    const link = new URL(exclusiveRequest(beat), 'https://raiseupentertainmentllc.com/');
+    assert.equal(link.pathname, '/contact.html');
+    const query = link.searchParams;
     assert.deepEqual(prefill(query.toString(), catalog), { reason: REASONS.exclusive, beat: beat.title });
     assert.equal(query.has('email'), false);
     assert.equal(query.has('message'), false);
@@ -25,12 +31,12 @@ test('exclusive requests need a beat and the owner can reply directly to the sub
   assert.throws(() => makePayload({ ...inquiry, beat: ' ' }), /beat name/);
   const payload = makePayload({ ...inquiry, name: ' Customer Name ', email: 'customer@example.com', beat: 'The Next Hit\r\nAnother header' });
   assert.equal(payload.name, 'Customer Name');
-  assert.equal(payload.replyto, 'customer@example.com');
+  assert.equal(payload._replyto, 'customer@example.com');
   assert.equal(payload.email, 'customer@example.com');
-  assert.equal(/[\r\n]/.test(payload.subject), false);
-  assert.equal(payload.form_page, 'https://raiseupentertainmentllc.com/contact.html');
-  assert.equal(payload.ccemail, undefined);
-  assert.equal(payload.autoresponse, undefined);
+  assert.equal(/[\r\n]/.test(payload._subject), false);
+  assert.equal(payload._url, 'https://raiseupentertainmentllc.com/contact.html');
+  assert.equal(payload._cc, undefined);
+  assert.equal(payload._autoresponse, undefined);
   assert.equal(makePayload({ ...inquiry, reason: REASONS.apparel }).beat, undefined);
 });
 
@@ -40,13 +46,13 @@ test('the submission uses POST, keeps message data out of the URL, and sets the 
     request = { url, options };
     return { ok: true, json: async () => ({ success: 'true' }) };
   });
-  assert.equal(request.url, 'https://api.web3forms.com/submit');
+  assert.equal(request.url, 'https://formsubmit.co/ajax/raiseupentllc@gmail.com');
   assert.equal(request.options.method, 'POST');
   assert.equal(request.options.credentials, 'omit');
   const body = JSON.parse(request.options.body);
   assert.equal(body.message, inquiry.message);
   assert.equal(body.beat, inquiry.beat);
-  assert.equal(body.replyto, inquiry.email);
+  assert.equal(body._replyto, inquiry.email);
 });
 
 test('provider rejection, HTTP errors, and lost responses never count as confirmed delivery', async () => {
@@ -62,11 +68,36 @@ test('provider rejection, HTTP errors, and lost responses never count as confirm
 
 test('the form has native validation, a no-JavaScript POST path, and required privacy and spam controls', () => {
   const html = fs.readFileSync(path.join(__dirname, '../contact.html'), 'utf8');
-  assert.match(html, /action="https:\/\/api.web3forms.com\/submit" method="POST"/);
+  assert.match(html, /action="https:\/\/formsubmit.co\/raiseupentllc@gmail.com" method="POST"/);
   for (const id of ['contactName', 'contactEmail', 'contactReason', 'contactMessage']) {
     assert.match(html, new RegExp('<(?:input|select|textarea)[^>]*id="' + id + '"[^>]*required'));
   }
-  assert.match(html, /name="botcheck"/);
+  assert.match(html, /name="_honey"/);
   assert.match(html, /privacy.html#contact-inquiries/);
   assert.doesNotMatch(html, /name="_captcha" value="false"/);
+});
+
+test('primary website Contact links open the inquiry form', () => {
+  for (const page of ['index.html', 'beats.html', 'packs.html', 'apparel.html', 'licensing.html', 'success.html', 'privacy.html', 'privacy-policy.html']) {
+    const html = fs.readFileSync(path.join(__dirname, '..', page), 'utf8');
+    assert.match(html, /href="contact.html">Contact<\/a>/, page);
+    assert.doesNotMatch(html, /href="mailto:[^"]+">Contact<\/a>/, page);
+  }
+});
+
+test('bundle inquiries preserve known pack selections without private message text in the URL', () => {
+  const packsScope = { window: {} };
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../scripts/packs-catalog.js'), 'utf8'), packsScope);
+  const packs = packsScope.window.RAISEUP_PACKS;
+  const ids = ['pack-growth-essentials-60', 'pack-legacy-drums-60', 'pack-trap-toolkit-60'];
+  const query = new URLSearchParams({ reason: 'beats', bundle: ids.join(',') });
+  const initial = prefill(query.toString(), catalog, packs);
+  assert.equal(initial.reason, REASONS.beats);
+  assert.equal(initial.beat, '3-pack bundle');
+  assert.ok(initial.message.includes('$17.99'));
+  for (const id of ids) assert.ok(initial.message.includes(packs.find(p => p.id === id).title));
+  assert.equal(query.has('message'), false);
+  assert.equal(query.has('email'), false);
+  assert.equal(prefill('?reason=beats&bundle=' + ['unknown', ...ids.slice(1)].join(','), catalog, packs).message, undefined);
+  assert.equal(prefill('?reason=beats&bundle=' + [ids[0], ids[0], ids[2]].join(','), catalog, packs).message, undefined);
 });

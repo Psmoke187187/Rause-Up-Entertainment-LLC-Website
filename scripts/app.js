@@ -32,7 +32,6 @@ window.addEventListener('rue:page-exit', sendListening);
 const impressions = new Set();
 const observer = typeof IntersectionObserver === 'function' ? new IntersectionObserver(entries => {entries.forEach(entry=>{const id=entry.target.dataset.beatId;if(entry.isIntersecting&&!impressions.has(id)&&track('beat_impression',{beat:id})){impressions.add(id);observer.unobserve(entry.target)}})}, {threshold:.5}) : null;
 function observeCards(){observer?.disconnect();grid?.querySelectorAll('.beat-card').forEach(card=>observer?.observe(card));}
-const orderEmail = (subject, body) => 'mailto:raiseupentllc@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 const standardCheckouts = {
   "club": {
     "url": "https://buy.stripe.com/cNi5kC7aPfzi47nf7rcs81c",
@@ -116,7 +115,7 @@ const standardCheckouts = {
   }
 };
 const bundleCheckout = "https://buy.stripe.com/eVqeVcdzdfzi33j1gBcs81w";
-const exclusiveRequest = beat => orderEmail('Exclusive beat inquiry — ' + beat.title, 'I am interested in the $249 Exclusive offer for ' + beat.title + ' (' + beat.id + '). Please confirm eligibility, previous licenses, trackouts and any Standard upgrade credit.');
+const exclusiveRequest = beat => 'contact.html?' + new URLSearchParams({ reason: 'exclusive', beat: beat.id }).toString();
 const bundleForm = document.getElementById('beatBundle');
 if (bundleForm) {
   const selects = Array.from(bundleForm.querySelectorAll('select'));

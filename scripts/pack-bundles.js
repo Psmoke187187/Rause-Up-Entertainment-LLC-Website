@@ -29,7 +29,7 @@
     const missing = need - selected.size;
     summary.textContent = selected.size+' of '+need+' selected · Proposed bundle price '+cost+(missing ? ' · Select '+missing+' more' : ' · Ready to request review');
     request.disabled = missing > 0;
-    request.textContent = missing > 0 ? 'Choose '+need+' packs to request' : 'Email my bundle request';
+    request.textContent = missing > 0 ? 'Choose '+need+' packs to request' : 'Request this bundle';
   }
   list.addEventListener('change', e => {
     const input = e.target.closest('[data-bundle-id]');
@@ -42,11 +42,8 @@
   request.addEventListener('click', () => {
     const need = Number(size.value) === 5 ? 5 : 3;
     if (selected.size !== need) return;
-    const names = choices.filter(p => selected.has(p.id)).map(p => '- '+p.title).join('\n');
-    const cost = need === 5 ? '$27.99' : '$17.99';
-    const subject = 'Raise Up '+need+'-pack bundle request';
-    const body = 'Hello Raise Up Entertainment,\n\nI am interested in the proposed '+need+'-pack bundle for '+cost+'.\n\n'+names+'\n\nPlease confirm the final downloadable sound counts, redistribution rights and Stripe checkout link before payment. I understand this is a request, not an order.\n';
-    window.location.href = 'mailto:raiseupentllc@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    const query = new URLSearchParams({ reason: 'beats', bundle: [...selected].join(',') });
+    window.location.href = 'contact.html?' + query.toString();
   });
   update();
 })();
