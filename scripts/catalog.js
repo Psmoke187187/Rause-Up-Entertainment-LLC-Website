@@ -17,7 +17,7 @@ window.RAISEUP_BEATS = [
   },
   {
     id: "motovation",
-    title: "Motovation",
+    title: "Motivation",
     genre: "Trap",
     mood: "Driven, cinematic motivational energy",
     cover: "assets/img/covers/motovation-cover-v2.webp",
@@ -25,7 +25,7 @@ window.RAISEUP_BEATS = [
   },
   {
     id: "bad-bitch",
-    title: "Bad B*tch",
+    title: "Bad One",
     genre: "Trap",
     mood: "Bold, glamorous, high-status energy",
     cover: "assets/img/covers/bad-bitch-cover.webp",
@@ -33,7 +33,7 @@ window.RAISEUP_BEATS = [
   },
   {
     id: "country-hore-beat",
-    title: "Country Hore Beat",
+    title: "Backroad",
     genre: "Country Trap",
     mood: "Rebellious western crossover energy",
     cover: "assets/img/covers/country-hore-beat-cover.webp",
@@ -89,7 +89,7 @@ window.RAISEUP_BEATS = [
   },
   {
     id: "taliban",
-    title: "Taliban",
+    title: "No Mercy",
     genre: "Hip-Hop",
     mood: "Heavy low end and a driving rhythmic pulse",
     cover: "assets/img/covers/taliban.webp",
